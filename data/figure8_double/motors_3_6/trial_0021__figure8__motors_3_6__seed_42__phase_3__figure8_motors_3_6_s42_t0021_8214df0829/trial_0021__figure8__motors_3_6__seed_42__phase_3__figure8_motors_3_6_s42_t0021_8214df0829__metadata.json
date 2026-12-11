@@ -1,0 +1,302 @@
+{
+  "storage_layout_version": 2,
+  "dataset_name": "trial_0021__figure8__motors_3_6__seed_42__phase_3__figure8_motors_3_6_s42_t0021_8214df0829",
+  "condition": "motors_3_6",
+  "files": {
+    "metadata.json": "trial_0021__figure8__motors_3_6__seed_42__phase_3__figure8_motors_3_6_s42_t0021_8214df0829__metadata.json",
+    "raw.jsonl": "trial_0021__figure8__motors_3_6__seed_42__phase_3__figure8_motors_3_6_s42_t0021_8214df0829__raw.jsonl",
+    "flight_data.csv": "trial_0021__figure8__motors_3_6__seed_42__phase_3__figure8_motors_3_6_s42_t0021_8214df0829__flight_data.csv",
+    "labels.csv": "trial_0021__figure8__motors_3_6__seed_42__phase_3__figure8_motors_3_6_s42_t0021_8214df0829__labels.csv",
+    "events.csv": "trial_0021__figure8__motors_3_6__seed_42__phase_3__figure8_motors_3_6_s42_t0021_8214df0829__events.csv",
+    "fault_status.csv": "trial_0021__figure8__motors_3_6__seed_42__phase_3__figure8_motors_3_6_s42_t0021_8214df0829__fault_status.csv"
+  },
+  "schema_version": 1,
+  "run_id": "figure8_motors_3_6_s42_t0021_8214df0829",
+  "parameters": {
+    "output_dir": "/home/kevinsh05/ros2_ws/hex_fault_data_figure8_double_corrected",
+    "run_id": "figure8_motors_3_6_s42_t0021_8214df0829",
+    "maneuver": "figure8",
+    "failed_motors": "3,6",
+    "seed": 42,
+    "trial_index": 21,
+    "fault_phase": 0,
+    "restore_only": false,
+    "target_altitude_m": 20.0,
+    "arrival_tolerance_m": 0.2,
+    "settle_min_s": 5.0,
+    "settle_dwell_s": 2.0,
+    "settle_altitude_tolerance_m": 0.3,
+    "settle_vz_tolerance_m_s": 0.2,
+    "period_s": 40.0,
+    "first_phase_guard_s": 2.0,
+    "post_fault_s": 10.0,
+    "preparation_timeout_sim_s": 120.0,
+    "startup_timeout_wall_s": 60.0,
+    "accept_timeout_wall_s": 10.0,
+    "apply_timeout_sim_s": 2.0,
+    "retry_interval_wall_s": 0.5,
+    "cleanup_timeout_wall_s": 10.0,
+    "clock_alignment_tolerance_s": 1.0,
+    "state_max_age_s": 1.0,
+    "landed_max_age_s": 2.5,
+    "status_max_age_s": 0.5,
+    "csv_rate_hz": 100.0,
+    "csv_stale_s": 0.2
+  },
+  "model": "hexacopter_0",
+  "topics": {
+    "acc": [
+      "vehicle_acceleration",
+      "VehicleAcceleration"
+    ],
+    "rates": [
+      "vehicle_angular_velocity",
+      "VehicleAngularVelocity"
+    ],
+    "position": [
+      "vehicle_local_position",
+      "VehicleLocalPosition"
+    ],
+    "attitude": [
+      "vehicle_attitude",
+      "VehicleAttitude"
+    ],
+    "local_sp": [
+      "vehicle_local_position_setpoint",
+      "VehicleLocalPositionSetpoint"
+    ],
+    "att_sp": [
+      "vehicle_attitude_setpoint_v1",
+      "VehicleAttitudeSetpoint"
+    ],
+    "rate_sp": [
+      "vehicle_rates_setpoint",
+      "VehicleRatesSetpoint"
+    ],
+    "trajectory": [
+      "trajectory_setpoint",
+      "TrajectorySetpoint"
+    ],
+    "motors": [
+      "actuator_motors",
+      "ActuatorMotors"
+    ],
+    "status": [
+      "vehicle_status_v1",
+      "VehicleStatus"
+    ],
+    "control_mode": [
+      "vehicle_control_mode",
+      "VehicleControlMode"
+    ],
+    "landed": [
+      "vehicle_land_detected",
+      "VehicleLandDetected"
+    ],
+    "command_ack": [
+      "vehicle_command_ack",
+      "VehicleCommandAck"
+    ],
+    "estimator": [
+      "estimator_status_flags",
+      "EstimatorStatusFlags"
+    ],
+    "failsafe": [
+      "failsafe_flags",
+      "FailsafeFlags"
+    ]
+  },
+  "motor_health_requested": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0
+  ],
+  "requested_phase": 3,
+  "fault_offset_s": 20.69311992347412,
+  "t0_ns": 41092804000000,
+  "maneuver_start_ns": 41106884000000,
+  "fault_requested_ns": 41127577119923,
+  "fault_applied_ns": 41127580000000,
+  "analysis_end_ns": 41137580000000,
+  "z_reference_m": 0.03909499943256378,
+  "label_valid": true,
+  "dataset_valid": true,
+  "restore_confirmed": true,
+  "csv_alignment": "causal previous sample, max(receipt, publication) <= grid time",
+  "initial_restore_applied_ns": 41066296000000,
+  "offboard_plan": {
+    "controller": "hex_fault_offboard_v1.2",
+    "frame": "NED",
+    "parameters": {
+      "px4_source_dir": "/home/kevinsh05/PX4-Autopilot",
+      "maneuver": "figure8",
+      "target_altitude_m": 20.0,
+      "period_s": 40.0,
+      "figure8_a_m": 10.0,
+      "figure8_b_m": 5.0,
+      "path_heading_offset_deg": 0.0,
+      "publish_rate_hz": 50.0,
+      "auto_arm": true,
+      "prestream_s": 2.0,
+      "armed_hold_s": 1.0,
+      "climb_speed_m_s": 1.5,
+      "climb_accel_m_s2": 1.0,
+      "entry_duration_s": 6.0,
+      "handshake_lead_s": 3.0,
+      "brake_duration_s": 3.0,
+      "recovery_hold_s": 3.0,
+      "state_timeout_s": 1.0,
+      "startup_timeout_wall_s": 90.0,
+      "landed_max_age_s": 2.5,
+      "takeoff_timeout_s": 90.0,
+      "maneuver_wait_timeout_s": 120.0,
+      "command_retry_s": 1.0,
+      "command_timeout_s": 8.0,
+      "restore_fallback_s": 5.0,
+      "restore_timeout_s": 12.0,
+      "landing_timeout_s": 120.0,
+      "target_system": 1,
+      "target_component": 1,
+      "source_system": 1,
+      "source_component": 191
+    },
+    "origin_ned_m": [
+      -14.299017906188965,
+      -0.34049898386001587,
+      -19.960905000567436
+    ],
+    "yaw_rad": -3.0403946293517947,
+    "path_heading_rad": -3.0403946293517947,
+    "climb_duration_s": 24.998546708375216,
+    "figure8_equation": "x=A*sin(2*pi*t/T), y=B*sin(4*pi*t/T)",
+    "ekf_resets": [
+      {
+        "sim_time_ns": 41076504000000,
+        "position_timestamp_ns": 41076500000000,
+        "stage": "CLIMB",
+        "counters_before": [
+          4,
+          3,
+          22
+        ],
+        "counters_after": [
+          4,
+          3,
+          23
+        ],
+        "delta_xyz_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "delta_heading_rad": -0.007308567874133587,
+        "before_recording": true
+      }
+    ]
+  },
+  "maneuver_start_request": {
+    "run_id": "figure8_motors_3_6_s42_t0021_8214df0829",
+    "maneuver": "figure8",
+    "period_s": 40.0,
+    "start_sim_time_ns": 41106884000000,
+    "entry_start_sim_time_ns": 41100884000000,
+    "flight_plan": {
+      "controller": "hex_fault_offboard_v1.2",
+      "frame": "NED",
+      "parameters": {
+        "px4_source_dir": "/home/kevinsh05/PX4-Autopilot",
+        "maneuver": "figure8",
+        "target_altitude_m": 20.0,
+        "period_s": 40.0,
+        "figure8_a_m": 10.0,
+        "figure8_b_m": 5.0,
+        "path_heading_offset_deg": 0.0,
+        "publish_rate_hz": 50.0,
+        "auto_arm": true,
+        "prestream_s": 2.0,
+        "armed_hold_s": 1.0,
+        "climb_speed_m_s": 1.5,
+        "climb_accel_m_s2": 1.0,
+        "entry_duration_s": 6.0,
+        "handshake_lead_s": 3.0,
+        "brake_duration_s": 3.0,
+        "recovery_hold_s": 3.0,
+        "state_timeout_s": 1.0,
+        "startup_timeout_wall_s": 90.0,
+        "landed_max_age_s": 2.5,
+        "takeoff_timeout_s": 90.0,
+        "maneuver_wait_timeout_s": 120.0,
+        "command_retry_s": 1.0,
+        "command_timeout_s": 8.0,
+        "restore_fallback_s": 5.0,
+        "restore_timeout_s": 12.0,
+        "landing_timeout_s": 120.0,
+        "target_system": 1,
+        "target_component": 1,
+        "source_system": 1,
+        "source_component": 191
+      },
+      "origin_ned_m": [
+        -14.299017906188965,
+        -0.34049898386001587,
+        -19.960905000567436
+      ],
+      "yaw_rad": -3.0403946293517947,
+      "path_heading_rad": -3.0403946293517947,
+      "climb_duration_s": 24.998546708375216,
+      "figure8_equation": "x=A*sin(2*pi*t/T), y=B*sin(4*pi*t/T)",
+      "ekf_resets": [
+        {
+          "sim_time_ns": 41076504000000,
+          "position_timestamp_ns": 41076500000000,
+          "stage": "CLIMB",
+          "counters_before": [
+            4,
+            3,
+            22
+          ],
+          "counters_after": [
+            4,
+            3,
+            23
+          ],
+          "delta_xyz_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "delta_heading_rad": -0.007308567874133587,
+          "before_recording": true
+        }
+      ]
+    }
+  },
+  "fault_schedule_error_ns": 2880077,
+  "actual_phase": 3,
+  "actual_phase_matches_requested": true,
+  "end_reason": "observation_complete",
+  "restore_applied_ns": 41137616000000,
+  "writer_error": "",
+  "dropped_records": 0,
+  "received_message_counts": {
+    "rates": 14403,
+    "motors": 14403,
+    "attitude": 7202,
+    "local_sp": 7202,
+    "att_sp": 7202,
+    "rate_sp": 14403,
+    "acc": 14402,
+    "position": 7202,
+    "trajectory": 3702,
+    "status": 145,
+    "control_mode": 145,
+    "failsafe": 134,
+    "estimator": 76,
+    "landed": 85,
+    "command_ack": 2
+  },
+  "csv_rows": 4478
+}
