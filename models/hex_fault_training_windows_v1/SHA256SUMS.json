@@ -1,0 +1,12 @@
+{
+  "README_KO.md": "75c7df0cecc6df6cdcdcf292c9c8d6443be1e8219dc850218a08015c274dd2dc",
+  "VERIFICATION.json": "fa133af34df577a5888fe291358208bc4c124a4824c6e333b19ab053c4d84dc0",
+  "config.json": "a02708de7ef1de245f5511b1d0b75ec5aa5ffcd6ed3fd8ec0f19b5b7d96839b6",
+  "inference.py": "726b8ee432a435a3a768d3447093cb7aaa84f28799afc0d81f2b0e1b3cf53013",
+  "open_report.bat": "612ffe69eaff425601efb776c0ab6a14d5d4c59b92c25d4cddf36709ad6b2cc3",
+  "requirements.txt": "5d4650241500f099495c2beabcc8ce27760981196101435a3d2611ccd3f9017b",
+  "run_training.bat": "782203e908e18b14b217e9387eed99f8159234cf5b2228cfd76a0673222ca683",
+  "setup_windows.bat": "302574a29dc4caa4f511e305b146202086e6f399ed49508437bb13e3fafc4e74",
+  "tests/test_training.py": "73bde635de75f3b1d36224ba0913ab96e3bccc4531d6baeca861a0db5867847f",
+  "train.py": "9226604500880a78a7e48b4670df4ddb5e9dff79a193d0c8e322bb0cb7792964"
+}

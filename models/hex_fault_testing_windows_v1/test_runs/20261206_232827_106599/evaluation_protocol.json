@@ -1,0 +1,132 @@
+{
+  "version": "locked_test_v1",
+  "window_samples": 50,
+  "input_hz": 100,
+  "stride_samples": 10,
+  "segment_start_s": -1.0,
+  "segment_end_s": 2.0,
+  "stable_duration_s": 0.2,
+  "bootstrap_repetitions": 2000,
+  "seed": 42,
+  "primary_accuracy": "equal-trial mean of exact-set window accuracy at 0 <= endpoint < 2 s",
+  "macro_f1": "six motor-positive F1 values, trial-balanced window weights",
+  "stable_identification": "first completion of >=0.2 s uninterrupted correct outputs; no retrospective backdating",
+  "normal_fpr": "any predicted fault / normal-state windows, equal-trial weights",
+  "quality_failures": "abort entire evaluation; never silently omit trials",
+  "clock": "causal windows; stride anchored to first CSV row, not fault onset",
+  "legacy_data": "previously examined data; existing test/dev partition retained, not a new blind test",
+  "fit_or_threshold_selection_on_test": false,
+  "latency_scope": "recorded simulation timestamps, not deployed end-to-end latency",
+  "training_future_replay_stride_samples": 1,
+  "actual_evaluation_stride_samples": 10,
+  "training_model_lock": {
+    "models": {
+      "LR": {
+        "file": "models/LR.joblib",
+        "sha256": "c43145b39df28bde4d5b7c27b64a8bd98d3d516c940ab5b6e312a5d2f327119e"
+      },
+      "RBF_SVM": {
+        "file": "models/RBF_SVM.joblib",
+        "sha256": "fa5d1975b29ed595e86d776092fa818e27e7060233f6fe4d3bbde4d7b8ec32a5"
+      },
+      "RF": {
+        "file": "models/RF.joblib",
+        "sha256": "aa36398ea6b265502746a98a37a03a3bedd32d89d35741904f742f3e2f8a1c01"
+      }
+    },
+    "source_trial_splits_sha256": "0a91d5d686d857f0d872e6049eb1d84d0adf1c218e4a9f6e12aedb774d8dcfd5",
+    "features_sha256": "67c385596348e8c097d5b25cd474e3a507b7d2edf1473b10e8244937ff32dd72",
+    "config": {
+      "protocol_version": "source_only_three_models_v1",
+      "seed": 42,
+      "source_maneuvers": [
+        "hover",
+        "figure8"
+      ],
+      "trials_per_condition": 52,
+      "split_per_phase": {
+        "train": 9,
+        "validation": 2,
+        "source_test_reserved": 2
+      },
+      "input_hz": 100,
+      "window_samples": 50,
+      "train_stride_samples": 10,
+      "future_replay_stride_samples": 1,
+      "segment_start_s": -1.0,
+      "segment_end_s": 2.0,
+      "max_topic_age_s": 0.2,
+      "minimum_height_m": 0.5,
+      "validation_fpr_limit_per_maneuver": 0.01,
+      "thresholds": {
+        "LR": 0.5,
+        "RBF_SVM": 0.0,
+        "RF": 0.5
+      },
+      "class_weights": [
+        null,
+        "balanced"
+      ],
+      "search": {
+        "LR": {
+          "C": [
+            0.01,
+            0.1,
+            1.0,
+            10.0
+          ]
+        },
+        "RBF_SVM": {
+          "C": [
+            0.1,
+            1.0,
+            10.0
+          ],
+          "gamma": [
+            "scale",
+            0.01,
+            0.1
+          ]
+        },
+        "RF": {
+          "max_depth": [
+            8,
+            null
+          ],
+          "min_samples_leaf": [
+            10,
+            5,
+            1
+          ]
+        }
+      },
+      "fixed": {
+        "LR": {
+          "penalty": "l2",
+          "solver": "lbfgs",
+          "max_iter": 3000,
+          "tol": 0.0001
+        },
+        "RBF_SVM": {
+          "kernel": "rbf",
+          "probability": false,
+          "cache_size": 256,
+          "tol": 0.001
+        },
+        "RF": {
+          "n_estimators": 300,
+          "max_features": "sqrt",
+          "bootstrap": true
+        }
+      }
+    },
+    "test_evaluated": false,
+    "double_data_read": false
+  },
+  "evaluation_code_sha256": "9984bfc4879929d1c84bb6928f36430842791a768e00bfb52ad2c7cc9064776b",
+  "plot_code_sha256": "326b04a348c83146aa9e65feedf127133713af870be085cc1a4fc167e30596c9",
+  "legacy_reference_sha256": "c81dc14a516fa6b484989bcc97e2c1833c40dcefdea24fed136be5b5f09cb344",
+  "python": "3.12.10",
+  "sklearn": "1.7.2",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

@@ -1,0 +1,19 @@
+{
+  "frozen_utc": "2026-12-08T21:03:22.979485+00:00",
+  "selected_candidate": "compact_w10_lambda0.0001",
+  "accepted_by_validation_gate": true,
+  "double_data_used_for_training_validation_selection": false,
+  "data_previously_examined": true,
+  "files": {
+    "core.py": "1d25dd1f7cd016f85bd571c61cf600f9904a365b9bdb0a986aa57f14147d958e",
+    "raw_io.py": "19b1085c1e581de91ff648d748c23fd381e4fa7413dceb21fcc68ddb03faf644",
+    "rf_runtime.py": "9d9facd455ac6ea72fe748f3be6aaf11eae49f90efb34b336b03c1d61571b089",
+    "prepare.py": "20ba5c4ca396962dbee3ea8b30a6bcd9cc3c8469d684966b3171c98e2b08ad5d",
+    "train.py": "2651de8faed495e15a48fde31738b7f8f3cf152307ac48ca25faeeef8d3e9b0b",
+    "protocol.json": "6432a9303602a75e3084b06794f7a493127d3516ce38993f9b1370c78b4a21b9",
+    "source_data_lock.json": "45b3eef4602a1affae83cb2be998f5f1d165fd7ea4cfa4fc3cd00acc57e09403",
+    "models/selected_model.json": "cfcc617d7a6d171e35ffa4360a52cbfe56fab4c10347d933ddc8febbee0b937d",
+    "models/RF_baseline.joblib": "aa36398ea6b265502746a98a37a03a3bedd32d89d35741904f742f3e2f8a1c01",
+    "results/validation_candidates.csv": "63b401d73f386b7b98c110cdd57a3ee240eba1bab4d0cdd1d66224b1e721b077"
+  }
+}

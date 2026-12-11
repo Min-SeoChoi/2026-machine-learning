@@ -1,0 +1,93 @@
+{
+  "data_root": "C:\\Users\\david\\Downloads",
+  "config": {
+    "protocol_version": "source_only_three_models_v1",
+    "seed": 42,
+    "source_maneuvers": [
+      "hover",
+      "figure8"
+    ],
+    "trials_per_condition": 52,
+    "split_per_phase": {
+      "train": 9,
+      "validation": 2,
+      "source_test_reserved": 2
+    },
+    "input_hz": 100,
+    "window_samples": 50,
+    "train_stride_samples": 10,
+    "future_replay_stride_samples": 1,
+    "segment_start_s": -1.0,
+    "segment_end_s": 2.0,
+    "max_topic_age_s": 0.2,
+    "minimum_height_m": 0.5,
+    "validation_fpr_limit_per_maneuver": 0.01,
+    "thresholds": {
+      "LR": 0.5,
+      "RBF_SVM": 0.0,
+      "RF": 0.5
+    },
+    "class_weights": [
+      null,
+      "balanced"
+    ],
+    "search": {
+      "LR": {
+        "C": [
+          0.01,
+          0.1,
+          1.0,
+          10.0
+        ]
+      },
+      "RBF_SVM": {
+        "C": [
+          0.1,
+          1.0,
+          10.0
+        ],
+        "gamma": [
+          "scale",
+          0.01,
+          0.1
+        ]
+      },
+      "RF": {
+        "max_depth": [
+          8,
+          null
+        ],
+        "min_samples_leaf": [
+          10,
+          5,
+          1
+        ]
+      }
+    },
+    "fixed": {
+      "LR": {
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "max_iter": 3000,
+        "tol": 0.0001
+      },
+      "RBF_SVM": {
+        "kernel": "rbf",
+        "probability": false,
+        "cache_size": 256,
+        "tol": 0.001
+      },
+      "RF": {
+        "n_estimators": 300,
+        "max_features": "sqrt",
+        "bootstrap": true
+      }
+    }
+  },
+  "script_sha256": "9226604500880a78a7e48b4670df4ddb5e9dff79a193d0c8e322bb0cb7792964",
+  "python": "3.12.10",
+  "numpy": "2.2.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.7.2",
+  "joblib": "1.5.2"
+}

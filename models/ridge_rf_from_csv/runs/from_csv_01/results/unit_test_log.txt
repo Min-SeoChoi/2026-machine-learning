@@ -1,0 +1,10 @@
+test_current_target_not_regressor (test_core.CoreTests.test_current_target_not_regressor) ... ok
+test_masks_and_direct_design_agree (test_core.CoreTests.test_masks_and_direct_design_agree) ... ok
+test_past_only_and_no_future (test_core.CoreTests.test_past_only_and_no_future) ... ok
+test_recent_equals_batch_and_ignores_labels (test_core.CoreTests.test_recent_equals_batch_and_ignores_labels) ... ok
+test_synthetic_hypothesis_recovery (test_core.CoreTests.test_synthetic_hypothesis_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.021s
+
+OK

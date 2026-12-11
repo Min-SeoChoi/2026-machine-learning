@@ -1,0 +1,119 @@
+{
+  "unit_tests": 5,
+  "unit_tests_passed": true,
+  "raw_validation_history_checks": 25,
+  "maximum_runtime_cost_difference": 1.3500311979441904e-13,
+  "runtime_fault_metadata_ignored": true,
+  "runtime_flags_match_batch": true,
+  "frozen_hashes_verified": true,
+  "runtime_example": {
+    "run_id": "figure8_healthy_s42_t0021_bd76220a3f",
+    "split": "validation",
+    "flight_sha256": "776da59381c8890d997e8deffd3df9cf21e4946aaebfc5c02ea9f2f6b5efcd3b"
+  },
+  "checks": [
+    {
+      "window_last_ns": 1257662000000,
+      "max_cost_difference": 8.526512829121202e-14
+    },
+    {
+      "window_last_ns": 1257762000000,
+      "max_cost_difference": 1.3500311979441904e-13
+    },
+    {
+      "window_last_ns": 1257862000000,
+      "max_cost_difference": 7.105427357601002e-14
+    },
+    {
+      "window_last_ns": 1257962000000,
+      "max_cost_difference": 9.237055564881302e-14
+    },
+    {
+      "window_last_ns": 1258062000000,
+      "max_cost_difference": 8.526512829121202e-14
+    },
+    {
+      "window_last_ns": 1258162000000,
+      "max_cost_difference": 8.526512829121202e-14
+    },
+    {
+      "window_last_ns": 1258262000000,
+      "max_cost_difference": 8.526512829121202e-14
+    },
+    {
+      "window_last_ns": 1258362000000,
+      "max_cost_difference": 1.1368683772161603e-13
+    },
+    {
+      "window_last_ns": 1258462000000,
+      "max_cost_difference": 1.3500311979441904e-13
+    },
+    {
+      "window_last_ns": 1258562000000,
+      "max_cost_difference": 7.105427357601002e-14
+    },
+    {
+      "window_last_ns": 1258662000000,
+      "max_cost_difference": 7.815970093361102e-14
+    },
+    {
+      "window_last_ns": 1258762000000,
+      "max_cost_difference": 8.526512829121202e-14
+    },
+    {
+      "window_last_ns": 1258862000000,
+      "max_cost_difference": 1.1368683772161603e-13
+    },
+    {
+      "window_last_ns": 1258962000000,
+      "max_cost_difference": 8.526512829121202e-14
+    },
+    {
+      "window_last_ns": 1259062000000,
+      "max_cost_difference": 9.947598300641403e-14
+    },
+    {
+      "window_last_ns": 1259162000000,
+      "max_cost_difference": 1.0474954237338352e-13
+    },
+    {
+      "window_last_ns": 1259262000000,
+      "max_cost_difference": 8.526512829121202e-14
+    },
+    {
+      "window_last_ns": 1259362000000,
+      "max_cost_difference": 1.1368683772161603e-13
+    },
+    {
+      "window_last_ns": 1259462000000,
+      "max_cost_difference": 6.394884621840902e-14
+    },
+    {
+      "window_last_ns": 1259562000000,
+      "max_cost_difference": 8.526512829121202e-14
+    },
+    {
+      "window_last_ns": 1259662000000,
+      "max_cost_difference": 8.526512829121202e-14
+    },
+    {
+      "window_last_ns": 1259762000000,
+      "max_cost_difference": 1.3500311979441904e-13
+    },
+    {
+      "window_last_ns": 1259862000000,
+      "max_cost_difference": 9.947598300641403e-14
+    },
+    {
+      "window_last_ns": 1259962000000,
+      "max_cost_difference": 8.526512829121202e-14
+    },
+    {
+      "window_last_ns": 1260062000000,
+      "max_cost_difference": 1.0696998842263383e-13
+    }
+  ],
+  "cpu_inference_median_ms": 0.811249999969732,
+  "cpu_inference_p95_ms": 1.0709749978559555,
+  "timing_is_not_flight_hardware_guarantee": true
+}

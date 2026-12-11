@@ -1,0 +1,21 @@
+{
+  "source": {
+    "common": true,
+    "motors": true,
+    "response": true,
+    "endpoints": true,
+    "labels": true
+  },
+  "test": {
+    "common": true,
+    "motors": true,
+    "response": true,
+    "endpoints": true,
+    "labels": true
+  },
+  "rf_features": true,
+  "prediction_flags": {
+    "RF": true,
+    "Ridge": true
+  }
+}

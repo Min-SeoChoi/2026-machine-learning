@@ -1,0 +1,39 @@
+{
+  "version": "raw-csv-v1",
+  "contains_preprocessed_arrays": false,
+  "code_files": [
+    "compare_frozen.py",
+    "core.py",
+    "inference.py",
+    "make_comparison_report.py",
+    "prepare.py",
+    "raw_io.py",
+    "rf_runtime.py",
+    "run_comparison.py",
+    "test_core.py",
+    "test_raw_io.py",
+    "train.py",
+    "verify.py"
+  ],
+  "sha256": {
+    "compare_frozen.py": "23d9a11bbf45fa41e681d86cc32b5ea8b1c626e9c61977b5a6fc73dbb94fdc34",
+    "core.py": "1d25dd1f7cd016f85bd571c61cf600f9904a365b9bdb0a986aa57f14147d958e",
+    "inference.py": "22579c0d1d6fc2e317ec0f80e548b8a1840aef8ce7c85688fc18b8fd8bdf03cc",
+    "make_comparison_report.py": "4dfa0337b5cc4b27a200b884fe74e702ef83f95a2f1739cbc81d36ccfeed69d3",
+    "prepare.py": "20ba5c4ca396962dbee3ea8b30a6bcd9cc3c8469d684966b3171c98e2b08ad5d",
+    "raw_io.py": "19b1085c1e581de91ff648d748c23fd381e4fa7413dceb21fcc68ddb03faf644",
+    "rf_runtime.py": "9d9facd455ac6ea72fe748f3be6aaf11eae49f90efb34b336b03c1d61571b089",
+    "run_comparison.py": "638caef8de3399c135e4edff5ad0e443af079f3e7470b3f260d07d86ba790cc5",
+    "test_core.py": "84289f1ec33568fff1f2e961d744604045dfc087984482d0635c2dc2c23da496",
+    "test_raw_io.py": "19449aa28fa232f3d07eb5b3c6822abcbcf0b49c54043fb3feff6751463f0a6d",
+    "train.py": "2651de8faed495e15a48fde31738b7f8f3cf152307ac48ca25faeeef8d3e9b0b",
+    "verify.py": "ce88e2825290f81750196d1dd6e9f0b8e2fe0e74fd7ae3fb324091878e80878c",
+    "protocol.json": "6432a9303602a75e3084b06794f7a493127d3516ce38993f9b1370c78b4a21b9",
+    "reference/source_manifest.csv": "0a91d5d686d857f0d872e6049eb1d84d0adf1c218e4a9f6e12aedb774d8dcfd5",
+    "reference/source_audit.csv": "26450b2b523748b6f1189c30854e308e887392f3a60e8f183ca098b50ee8aba0",
+    "reference/test_manifest.csv": "118f35b135e4f392b511d59cad09e4b0f8ff22b5262bd7c3c093b843e17b5da7",
+    "reference/test_audit.csv": "a1cf9ad90686f3be62f2de4401d6693e7cdbbcda89ecd9917cbff4c34176a24a",
+    "reference/expected_reproduction.json": "dce400d6af90b205ce2bf549d4a83b1772d4cbd8a72167341a355738c15fa966",
+    "models/RF_baseline.joblib": "aa36398ea6b265502746a98a37a03a3bedd32d89d35741904f742f3e2f8a1c01"
+  }
+}

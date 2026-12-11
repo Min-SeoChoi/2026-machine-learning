@@ -1,0 +1,22 @@
+{
+  "completed": true,
+  "raw_preprocessing_performed": true,
+  "reused_preprocessed_arrays": false,
+  "ridge_retrained": true,
+  "rf_refitted": false,
+  "rf_predictions_recomputed": true,
+  "test_used_for_training_or_selection": false,
+  "source_only_split": {
+    "train": 504,
+    "validation": 112
+  },
+  "test_trials": {
+    "source": 112,
+    "double": 720
+  },
+  "data_roots": [
+    "C:\\Users\\david\\Downloads"
+  ],
+  "package_contract_sha256": "036d39a1028032c4873b7a736f9cd5e9f935890a3af3566b85516f515b015224",
+  "report": "C:\\Users\\david\\Downloads\\ridge_rf_from_csv\\runs\\from_csv_01\\report.html"
+}

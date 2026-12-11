@@ -1,0 +1,68 @@
+{
+  "scope": "reference reproduction checks only; never inputs to fitting or inference",
+  "arrays": {
+    "source": {
+      "common": {
+        "shape": [
+          15476,
+          3,
+          12
+        ],
+        "sha256": "6d1aae74ec8b72145e4b3c44969435bd2c553d2c8f185afb41142249cbcc0ad7"
+      },
+      "motors": {
+        "shape": [
+          15476,
+          3,
+          6,
+          14
+        ],
+        "sha256": "b19fbc43369ee6a8807afcff43cbdc57000bc853acc0dac7c55cf362164469b1"
+      },
+      "response": {
+        "shape": [
+          15476,
+          3,
+          4
+        ],
+        "sha256": "8dc01d5e6cf8b69dc8d2c40dda12ccd45bba2d973902aab36c0c1074889f8215"
+      },
+      "window_last_ns_sha256": "fd8c2e6251e0e29c53a4e4ade5271f5f7fa0c1ce95443943b6b493cd6d6dc342",
+      "labels_sha256": "a958fb831c141574cac63196b77ddbbd7e027cfa535abb8b9a42abd47cbeecc6"
+    },
+    "test": {
+      "common": {
+        "shape": [
+          20890,
+          3,
+          12
+        ],
+        "sha256": "054f5e52596b9775f29d0cad73f1faef586e43a42d85ca5973e0919d6d536e6f"
+      },
+      "motors": {
+        "shape": [
+          20890,
+          3,
+          6,
+          14
+        ],
+        "sha256": "d62e3a427e81ff47214a3cf7f1b242b9f564a64dc4a1a5b112689fae82654938"
+      },
+      "response": {
+        "shape": [
+          20890,
+          3,
+          4
+        ],
+        "sha256": "5105b11639a83a56384e2679807b6e0445731521c014a4b2435cbb2a36e2fd02"
+      },
+      "window_last_ns_sha256": "4b24b982e7ffa35dfb48bdc10d6d80d3c3c27e88fdb65bc205ab4764cda1744d",
+      "labels_sha256": "25e61be631853af6859ad6ae4bb7b115e41ac8e34687de9072b5aa69a6d5e406"
+    }
+  },
+  "prediction_flags": {
+    "RF": "028788d539f6b6085255395d01bfc8c60719d6dec5adb9e017faded4dcf4931f",
+    "Ridge": "9ffe5b78e95e807c1505ad6392c3eda3685a2762cd6aaf1404bc2cb46c2ccca4"
+  },
+  "rf_test_features_sha256": "c83605e197505983ee4e976d1e231b9e7514e640b9380ecfc43d318d2553106d"
+}

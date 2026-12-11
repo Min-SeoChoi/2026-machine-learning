@@ -1,0 +1,226 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>Source-only training and validation</title>
+<style>body{font-family:Arial,sans-serif;max-width:1150px;margin:32px auto;padding:0 20px;line-height:1.6;color:#153045}table{border-collapse:collapse;font-size:14px;width:100%;margin:15px 0}th,td{border:1px solid #cbd6dd;padding:7px;text-align:left}th{background:#eaf2f7}img{max-width:100%}.warning{background:#fff0da;padding:16px}code{background:#f1f4f6}</style>
+<h1>LR · RBF SVM · RF: 학습 및 검증</h1><p>정상·단일 고장만 사용. 이중 고장 데이터 읽기/학습/튜닝 없음.</p>
+<p><strong>아래 수치는 하이퍼파라미터 선택에 사용한 검증 성능입니다. 독립 시험 성능이나 이중 고장 성능이 아닙니다.</strong></p>
+<h2>Trial 분할</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>maneuver</th>
+      <th>split</th>
+      <th>trials</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>figure8</td>
+      <td>source_test_reserved</td>
+      <td>56</td>
+    </tr>
+    <tr>
+      <td>figure8</td>
+      <td>train</td>
+      <td>252</td>
+    </tr>
+    <tr>
+      <td>figure8</td>
+      <td>validation</td>
+      <td>56</td>
+    </tr>
+    <tr>
+      <td>hover</td>
+      <td>source_test_reserved</td>
+      <td>56</td>
+    </tr>
+    <tr>
+      <td>hover</td>
+      <td>train</td>
+      <td>252</td>
+    </tr>
+    <tr>
+      <td>hover</td>
+      <td>validation</td>
+      <td>56</td>
+    </tr>
+  </tbody>
+</table><h2>실제 학습·검증 윈도우 수</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>maneuver</th>
+      <th>split</th>
+      <th>windows</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>figure8</td>
+      <td>train</td>
+      <td>6334</td>
+    </tr>
+    <tr>
+      <td>figure8</td>
+      <td>validation</td>
+      <td>1405</td>
+    </tr>
+    <tr>
+      <td>hover</td>
+      <td>train</td>
+      <td>6333</td>
+    </tr>
+    <tr>
+      <td>hover</td>
+      <td>validation</td>
+      <td>1404</td>
+    </tr>
+  </tbody>
+</table>
+<p>12개 신호 × 평균/표준편차(ddof=0)/마지막−첫 값 = 36개 특징. 100 Hz, 50샘플 윈도우, 10샘플 이동.
+고장 전 1초~후 2초의 모든 입력 샘플을 범위 안에 둡니다. 전환 윈도우의 정답은 마지막 샘플 시점입니다.
+윈도우 이동 시계는 CSV 시작 행 기준이며 고장 시점에 재설정하지 않습니다.</p>
+<h2>선택된 설정</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>params</th>
+      <th>FPR target met</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>LR</td>
+      <td>{"C":10.0,"class_weight":"balanced"}</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>RBF_SVM</td>
+      <td>{"C":10.0,"class_weight":"balanced","gamma":0.1}</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>RF</td>
+      <td>{"class_weight":"balanced","max_depth":null,"min_samples_leaf":5}</td>
+      <td>True</td>
+    </tr>
+  </tbody>
+</table>
+<p>선택: 두 기동 모두 정상 윈도우의 any-fault FPR ≤ 1%인 후보 중 macro-F1 최대.
+동률은 exact-set 정확도, 낮은 최대 기동 FPR, 후보 순서로 결정합니다. 임계값 LR/RF=0.5, SVM=0.</p>
+<h2>검증 결과</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>maneuver</th>
+      <th>trials</th>
+      <th>windows</th>
+      <th>macro_f1</th>
+      <th>exact_set_accuracy</th>
+      <th>normal_windows</th>
+      <th>healthy_any_fault_fpr</th>
+      <th>meets_fpr_target_both_maneuvers</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>LR</td>
+      <td>all</td>
+      <td>112</td>
+      <td>2809</td>
+      <td>0.99660</td>
+      <td>0.99537</td>
+      <td>889</td>
+      <td>0.00000</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>LR</td>
+      <td>hover</td>
+      <td>56</td>
+      <td>1404</td>
+      <td>0.99738</td>
+      <td>0.99644</td>
+      <td>444</td>
+      <td>0.00000</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>LR</td>
+      <td>figure8</td>
+      <td>56</td>
+      <td>1405</td>
+      <td>0.99582</td>
+      <td>0.99431</td>
+      <td>445</td>
+      <td>0.00000</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>RBF_SVM</td>
+      <td>all</td>
+      <td>112</td>
+      <td>2809</td>
+      <td>0.99660</td>
+      <td>0.99573</td>
+      <td>889</td>
+      <td>0.00000</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>RBF_SVM</td>
+      <td>hover</td>
+      <td>56</td>
+      <td>1404</td>
+      <td>0.99738</td>
+      <td>0.99644</td>
+      <td>444</td>
+      <td>0.00000</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>RBF_SVM</td>
+      <td>figure8</td>
+      <td>56</td>
+      <td>1405</td>
+      <td>0.99581</td>
+      <td>0.99502</td>
+      <td>445</td>
+      <td>0.00000</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>RF</td>
+      <td>all</td>
+      <td>112</td>
+      <td>2809</td>
+      <td>0.99607</td>
+      <td>0.99466</td>
+      <td>889</td>
+      <td>0.00000</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>RF</td>
+      <td>hover</td>
+      <td>56</td>
+      <td>1404</td>
+      <td>0.99634</td>
+      <td>0.99501</td>
+      <td>444</td>
+      <td>0.00000</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>RF</td>
+      <td>figure8</td>
+      <td>56</td>
+      <td>1405</td>
+      <td>0.99581</td>
+      <td>0.99431</td>
+      <td>445</td>
+      <td>0.00000</td>
+      <td>True</td>
+    </tr>
+  </tbody>
+</table><img src="validation_summary.png" alt="Validation metrics">
+<p>완전 식별 정확도는 각 윈도우에서 6개 출력이 모두 정답인 비율입니다. 일정 구간 중 한 번 맞으면 성공으로 세지 않습니다.
+정상 오경보율은 정답 6개가 모두 0인 윈도우 중 하나 이상을 고장으로 출력한 비율이며, 고장 trial의 고장 전 윈도우도 포함합니다.</p>
+<p>원본 파일은 변경하지 않았습니다. 보류된 정상·단일 시험 112회의 flight/labels CSV와 두 이중 고장 폴더는 읽지 않았습니다.
+이번 실행은 학습·검증 단계이며 실제 하드웨어 실시간 지연 또는 연속 감지·식별 지연은 측정하지 않았습니다.</p></html>

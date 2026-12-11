@@ -1,0 +1,45 @@
+{
+  "unit_tests": {
+    "passed": 10,
+    "failed": 0
+  },
+  "full_synthetic_cli": {
+    "trials": 832,
+    "source": 112,
+    "double": 720,
+    "models": [
+      "LR",
+      "RBF_SVM",
+      "RF"
+    ],
+    "passed": true,
+    "rf_trees_in_test_only": 5,
+    "data_is_synthetic_not_user_performance": true,
+    "model_hash_tamper_rejected": true
+  },
+  "actual_data_preprocessing": {
+    "double_hover_motors_1_2_trials": 24,
+    "double_figure8_motors_1_2_trials": 24,
+    "figure8_healthy_samples": 1,
+    "figure8_single_fault_samples": 1,
+    "passed": true
+  },
+  "checks": [
+    "source feature equality against training implementation",
+    "causal 100/200 Hz equivalence",
+    "no future sample leakage",
+    "bad metadata/quality/labels rejected",
+    "0.2 s confirmation uses third 0.1 s output",
+    "single first hit does not imply sustained success",
+    "all-failure metrics keep denominator and NaN latency",
+    "model unchanged after CLI test",
+    "review ZIP integrity",
+    "graph layout inspected"
+  ],
+  "host": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "native_windows_execution_in_this_environment": false,
+  "user_832_trial_performance_evaluated": false,
+  "training_core_sha256": "9226604500880a78a7e48b4670df4ddb5e9dff79a193d0c8e322bb0cb7792964",
+  "note": "Run uses the existing Windows training virtual environment and exact supplied model run. No synthetic data/models/results included in the deliverable."
+}

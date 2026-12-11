@@ -1,0 +1,104 @@
+{
+  "models": {
+    "LR": {
+      "file": "models/LR.joblib",
+      "sha256": "c43145b39df28bde4d5b7c27b64a8bd98d3d516c940ab5b6e312a5d2f327119e"
+    },
+    "RBF_SVM": {
+      "file": "models/RBF_SVM.joblib",
+      "sha256": "fa5d1975b29ed595e86d776092fa818e27e7060233f6fe4d3bbde4d7b8ec32a5"
+    },
+    "RF": {
+      "file": "models/RF.joblib",
+      "sha256": "aa36398ea6b265502746a98a37a03a3bedd32d89d35741904f742f3e2f8a1c01"
+    }
+  },
+  "source_trial_splits_sha256": "0a91d5d686d857f0d872e6049eb1d84d0adf1c218e4a9f6e12aedb774d8dcfd5",
+  "features_sha256": "67c385596348e8c097d5b25cd474e3a507b7d2edf1473b10e8244937ff32dd72",
+  "config": {
+    "protocol_version": "source_only_three_models_v1",
+    "seed": 42,
+    "source_maneuvers": [
+      "hover",
+      "figure8"
+    ],
+    "trials_per_condition": 52,
+    "split_per_phase": {
+      "train": 9,
+      "validation": 2,
+      "source_test_reserved": 2
+    },
+    "input_hz": 100,
+    "window_samples": 50,
+    "train_stride_samples": 10,
+    "future_replay_stride_samples": 1,
+    "segment_start_s": -1.0,
+    "segment_end_s": 2.0,
+    "max_topic_age_s": 0.2,
+    "minimum_height_m": 0.5,
+    "validation_fpr_limit_per_maneuver": 0.01,
+    "thresholds": {
+      "LR": 0.5,
+      "RBF_SVM": 0.0,
+      "RF": 0.5
+    },
+    "class_weights": [
+      null,
+      "balanced"
+    ],
+    "search": {
+      "LR": {
+        "C": [
+          0.01,
+          0.1,
+          1.0,
+          10.0
+        ]
+      },
+      "RBF_SVM": {
+        "C": [
+          0.1,
+          1.0,
+          10.0
+        ],
+        "gamma": [
+          "scale",
+          0.01,
+          0.1
+        ]
+      },
+      "RF": {
+        "max_depth": [
+          8,
+          null
+        ],
+        "min_samples_leaf": [
+          10,
+          5,
+          1
+        ]
+      }
+    },
+    "fixed": {
+      "LR": {
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "max_iter": 3000,
+        "tol": 0.0001
+      },
+      "RBF_SVM": {
+        "kernel": "rbf",
+        "probability": false,
+        "cache_size": 256,
+        "tol": 0.001
+      },
+      "RF": {
+        "n_estimators": 300,
+        "max_features": "sqrt",
+        "bootstrap": true
+      }
+    }
+  },
+  "test_evaluated": false,
+  "double_data_read": false
+}

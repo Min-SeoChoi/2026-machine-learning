@@ -1,0 +1,19 @@
+{
+  "mode": "test",
+  "trials": 832,
+  "windows": 20890,
+  "raw_hashes_verified": true,
+  "origin": "fresh original CSV/JSON in this run",
+  "reused_preprocessed_arrays": false,
+  "endpoints_and_labels_rebuilt_from_raw": true,
+  "physical_parameter_files_used": false,
+  "files": {
+    "data/test.npz": "a1b2c375a39275ee00f35d5fb14cf49650e4170f446a20e4dbe7873a5c0d883f",
+    "data/test_metadata.csv.gz": "0c214e2c3bb9914d9a23809a0b4913955788c2adb424e58c203a045cde770376",
+    "data/rf_test_features.npz": "f7ec9f19648edfd244470c5e4c5e0c1276208b91c65c2378d5419e1fab484043",
+    "data/test_window_origins.csv.gz": "2f9c5a8a2c728db17687d9ac012403f9c196fb3a8c8734074b611d37a7678ab1",
+    "reference/test_manifest.csv": "118f35b135e4f392b511d59cad09e4b0f8ff22b5262bd7c3c093b843e17b5da7",
+    "reference/test_audit.csv": "a1cf9ad90686f3be62f2de4401d6693e7cdbbcda89ecd9917cbff4c34176a24a",
+    "results/test_raw_audit.csv": "447f45c233ed154e0737d7f9389a568ce74e6a53d0ad52c8ebf875f2dfa12918"
+  }
+}

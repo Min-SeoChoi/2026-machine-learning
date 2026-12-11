@@ -1,0 +1,1789 @@
+﻿dataset,maneuver,model,true,predicted,windows,row_percent
+source,all,LR,Healthy,Healthy,320,100.0
+source,all,LR,Healthy,M1,0,0.0
+source,all,LR,Healthy,M2,0,0.0
+source,all,LR,Healthy,M3,0,0.0
+source,all,LR,Healthy,M4,0,0.0
+source,all,LR,Healthy,M5,0,0.0
+source,all,LR,Healthy,M6,0,0.0
+source,all,LR,Healthy,Multiple,0,0.0
+source,all,LR,M1,Healthy,1,0.3124999999999982
+source,all,LR,M1,M1,319,99.6875
+source,all,LR,M1,M2,0,0.0
+source,all,LR,M1,M3,0,0.0
+source,all,LR,M1,M4,0,0.0
+source,all,LR,M1,M5,0,0.0
+source,all,LR,M1,M6,0,0.0
+source,all,LR,M1,Multiple,0,0.0
+source,all,LR,M2,Healthy,5,1.5624999999999916
+source,all,LR,M2,M1,0,0.0
+source,all,LR,M2,M2,309,96.56250000000001
+source,all,LR,M2,M3,0,0.0
+source,all,LR,M2,M4,0,0.0
+source,all,LR,M2,M5,0,0.0
+source,all,LR,M2,M6,0,0.0
+source,all,LR,M2,Multiple,6,1.8749999999999898
+source,all,LR,M3,Healthy,4,1.2499999999999931
+source,all,LR,M3,M1,0,0.0
+source,all,LR,M3,M2,0,0.0
+source,all,LR,M3,M3,314,98.125
+source,all,LR,M3,M4,0,0.0
+source,all,LR,M3,M5,0,0.0
+source,all,LR,M3,M6,0,0.0
+source,all,LR,M3,Multiple,2,0.6249999999999966
+source,all,LR,M4,Healthy,3,0.9374999999999949
+source,all,LR,M4,M1,0,0.0
+source,all,LR,M4,M2,0,0.0
+source,all,LR,M4,M3,0,0.0
+source,all,LR,M4,M4,317,99.06250000000001
+source,all,LR,M4,M5,0,0.0
+source,all,LR,M4,M6,0,0.0
+source,all,LR,M4,Multiple,0,0.0
+source,all,LR,M5,Healthy,1,0.3124999999999982
+source,all,LR,M5,M1,0,0.0
+source,all,LR,M5,M2,0,0.0
+source,all,LR,M5,M3,0,0.0
+source,all,LR,M5,M4,0,0.0
+source,all,LR,M5,M5,319,99.6875
+source,all,LR,M5,M6,0,0.0
+source,all,LR,M5,Multiple,0,0.0
+source,all,LR,M6,Healthy,1,0.3124999999999982
+source,all,LR,M6,M1,0,0.0
+source,all,LR,M6,M2,0,0.0
+source,all,LR,M6,M3,0,0.0
+source,all,LR,M6,M4,0,0.0
+source,all,LR,M6,M5,0,0.0
+source,all,LR,M6,M6,319,99.6875
+source,all,LR,M6,Multiple,0,0.0
+source,all,RBF_SVM,Healthy,Healthy,320,100.0
+source,all,RBF_SVM,Healthy,M1,0,0.0
+source,all,RBF_SVM,Healthy,M2,0,0.0
+source,all,RBF_SVM,Healthy,M3,0,0.0
+source,all,RBF_SVM,Healthy,M4,0,0.0
+source,all,RBF_SVM,Healthy,M5,0,0.0
+source,all,RBF_SVM,Healthy,M6,0,0.0
+source,all,RBF_SVM,Healthy,Multiple,0,0.0
+source,all,RBF_SVM,M1,Healthy,1,0.3124999999999982
+source,all,RBF_SVM,M1,M1,319,99.6875
+source,all,RBF_SVM,M1,M2,0,0.0
+source,all,RBF_SVM,M1,M3,0,0.0
+source,all,RBF_SVM,M1,M4,0,0.0
+source,all,RBF_SVM,M1,M5,0,0.0
+source,all,RBF_SVM,M1,M6,0,0.0
+source,all,RBF_SVM,M1,Multiple,0,0.0
+source,all,RBF_SVM,M2,Healthy,13,4.06249999999998
+source,all,RBF_SVM,M2,M1,0,0.0
+source,all,RBF_SVM,M2,M2,307,95.93750000000003
+source,all,RBF_SVM,M2,M3,0,0.0
+source,all,RBF_SVM,M2,M4,0,0.0
+source,all,RBF_SVM,M2,M5,0,0.0
+source,all,RBF_SVM,M2,M6,0,0.0
+source,all,RBF_SVM,M2,Multiple,0,0.0
+source,all,RBF_SVM,M3,Healthy,4,1.2499999999999931
+source,all,RBF_SVM,M3,M1,0,0.0
+source,all,RBF_SVM,M3,M2,0,0.0
+source,all,RBF_SVM,M3,M3,316,98.75000000000001
+source,all,RBF_SVM,M3,M4,0,0.0
+source,all,RBF_SVM,M3,M5,0,0.0
+source,all,RBF_SVM,M3,M6,0,0.0
+source,all,RBF_SVM,M3,Multiple,0,0.0
+source,all,RBF_SVM,M4,Healthy,3,0.9374999999999949
+source,all,RBF_SVM,M4,M1,0,0.0
+source,all,RBF_SVM,M4,M2,0,0.0
+source,all,RBF_SVM,M4,M3,0,0.0
+source,all,RBF_SVM,M4,M4,317,99.06250000000001
+source,all,RBF_SVM,M4,M5,0,0.0
+source,all,RBF_SVM,M4,M6,0,0.0
+source,all,RBF_SVM,M4,Multiple,0,0.0
+source,all,RBF_SVM,M5,Healthy,1,0.3124999999999982
+source,all,RBF_SVM,M5,M1,0,0.0
+source,all,RBF_SVM,M5,M2,0,0.0
+source,all,RBF_SVM,M5,M3,0,0.0
+source,all,RBF_SVM,M5,M4,0,0.0
+source,all,RBF_SVM,M5,M5,319,99.6875
+source,all,RBF_SVM,M5,M6,0,0.0
+source,all,RBF_SVM,M5,Multiple,0,0.0
+source,all,RBF_SVM,M6,Healthy,1,0.3124999999999982
+source,all,RBF_SVM,M6,M1,0,0.0
+source,all,RBF_SVM,M6,M2,0,0.0
+source,all,RBF_SVM,M6,M3,0,0.0
+source,all,RBF_SVM,M6,M4,0,0.0
+source,all,RBF_SVM,M6,M5,0,0.0
+source,all,RBF_SVM,M6,M6,319,99.6875
+source,all,RBF_SVM,M6,Multiple,0,0.0
+source,all,RF,Healthy,Healthy,320,100.0
+source,all,RF,Healthy,M1,0,0.0
+source,all,RF,Healthy,M2,0,0.0
+source,all,RF,Healthy,M3,0,0.0
+source,all,RF,Healthy,M4,0,0.0
+source,all,RF,Healthy,M5,0,0.0
+source,all,RF,Healthy,M6,0,0.0
+source,all,RF,Healthy,Multiple,0,0.0
+source,all,RF,M1,Healthy,1,0.3124999999999982
+source,all,RF,M1,M1,319,99.6875
+source,all,RF,M1,M2,0,0.0
+source,all,RF,M1,M3,0,0.0
+source,all,RF,M1,M4,0,0.0
+source,all,RF,M1,M5,0,0.0
+source,all,RF,M1,M6,0,0.0
+source,all,RF,M1,Multiple,0,0.0
+source,all,RF,M2,Healthy,2,0.6249999999999964
+source,all,RF,M2,M1,0,0.0
+source,all,RF,M2,M2,318,99.37499999999999
+source,all,RF,M2,M3,0,0.0
+source,all,RF,M2,M4,0,0.0
+source,all,RF,M2,M5,0,0.0
+source,all,RF,M2,M6,0,0.0
+source,all,RF,M2,Multiple,0,0.0
+source,all,RF,M3,Healthy,4,1.2499999999999931
+source,all,RF,M3,M1,0,0.0
+source,all,RF,M3,M2,0,0.0
+source,all,RF,M3,M3,316,98.75000000000001
+source,all,RF,M3,M4,0,0.0
+source,all,RF,M3,M5,0,0.0
+source,all,RF,M3,M6,0,0.0
+source,all,RF,M3,Multiple,0,0.0
+source,all,RF,M4,Healthy,3,0.9374999999999949
+source,all,RF,M4,M1,0,0.0
+source,all,RF,M4,M2,0,0.0
+source,all,RF,M4,M3,0,0.0
+source,all,RF,M4,M4,317,99.06250000000001
+source,all,RF,M4,M5,0,0.0
+source,all,RF,M4,M6,0,0.0
+source,all,RF,M4,Multiple,0,0.0
+source,all,RF,M5,Healthy,2,0.6249999999999964
+source,all,RF,M5,M1,0,0.0
+source,all,RF,M5,M2,0,0.0
+source,all,RF,M5,M3,0,0.0
+source,all,RF,M5,M4,0,0.0
+source,all,RF,M5,M5,318,99.37499999999999
+source,all,RF,M5,M6,0,0.0
+source,all,RF,M5,Multiple,0,0.0
+source,all,RF,M6,Healthy,1,0.3124999999999982
+source,all,RF,M6,M1,0,0.0
+source,all,RF,M6,M2,0,0.0
+source,all,RF,M6,M3,0,0.0
+source,all,RF,M6,M4,0,0.0
+source,all,RF,M6,M5,0,0.0
+source,all,RF,M6,M6,319,99.6875
+source,all,RF,M6,Multiple,0,0.0
+double,hover,LR,1 + 2,Healthy,445,92.7083333333334
+double,hover,LR,1 + 2,Single,14,2.9166666666666448
+double,hover,LR,1 + 2,1 + 2,0,0.0
+double,hover,LR,1 + 2,1 + 3,0,0.0
+double,hover,LR,1 + 2,1 + 4,0,0.0
+double,hover,LR,1 + 2,1 + 5,0,0.0
+double,hover,LR,1 + 2,1 + 6,0,0.0
+double,hover,LR,1 + 2,2 + 3,0,0.0
+double,hover,LR,1 + 2,2 + 4,0,0.0
+double,hover,LR,1 + 2,2 + 5,6,1.2499999999999905
+double,hover,LR,1 + 2,2 + 6,0,0.0
+double,hover,LR,1 + 2,3 + 4,0,0.0
+double,hover,LR,1 + 2,3 + 5,0,0.0
+double,hover,LR,1 + 2,3 + 6,0,0.0
+double,hover,LR,1 + 2,4 + 5,0,0.0
+double,hover,LR,1 + 2,4 + 6,0,0.0
+double,hover,LR,1 + 2,5 + 6,0,0.0
+double,hover,LR,1 + 2,3+,15,3.124999999999977
+double,hover,LR,1 + 3,Healthy,8,1.6666666666666548
+double,hover,LR,1 + 3,Single,30,6.249999999999958
+double,hover,LR,1 + 3,1 + 2,0,0.0
+double,hover,LR,1 + 3,1 + 3,425,88.54166666666673
+double,hover,LR,1 + 3,1 + 4,0,0.0
+double,hover,LR,1 + 3,1 + 5,0,0.0
+double,hover,LR,1 + 3,1 + 6,0,0.0
+double,hover,LR,1 + 3,2 + 3,0,0.0
+double,hover,LR,1 + 3,2 + 4,0,0.0
+double,hover,LR,1 + 3,2 + 5,0,0.0
+double,hover,LR,1 + 3,2 + 6,0,0.0
+double,hover,LR,1 + 3,3 + 4,0,0.0
+double,hover,LR,1 + 3,3 + 5,0,0.0
+double,hover,LR,1 + 3,3 + 6,0,0.0
+double,hover,LR,1 + 3,4 + 5,0,0.0
+double,hover,LR,1 + 3,4 + 6,0,0.0
+double,hover,LR,1 + 3,5 + 6,0,0.0
+double,hover,LR,1 + 3,3+,17,3.541666666666642
+double,hover,LR,1 + 4,Healthy,30,6.24999999999997
+double,hover,LR,1 + 4,Single,75,15.624999999999895
+double,hover,LR,1 + 4,1 + 2,0,0.0
+double,hover,LR,1 + 4,1 + 3,0,0.0
+double,hover,LR,1 + 4,1 + 4,375,78.12500000000013
+double,hover,LR,1 + 4,1 + 5,0,0.0
+double,hover,LR,1 + 4,1 + 6,0,0.0
+double,hover,LR,1 + 4,2 + 3,0,0.0
+double,hover,LR,1 + 4,2 + 4,0,0.0
+double,hover,LR,1 + 4,2 + 5,0,0.0
+double,hover,LR,1 + 4,2 + 6,0,0.0
+double,hover,LR,1 + 4,3 + 4,0,0.0
+double,hover,LR,1 + 4,3 + 5,0,0.0
+double,hover,LR,1 + 4,3 + 6,0,0.0
+double,hover,LR,1 + 4,4 + 5,0,0.0
+double,hover,LR,1 + 4,4 + 6,0,0.0
+double,hover,LR,1 + 4,5 + 6,0,0.0
+double,hover,LR,1 + 4,3+,0,0.0
+double,hover,LR,1 + 5,Healthy,77,16.04166666666658
+double,hover,LR,1 + 5,Single,65,13.541666666666599
+double,hover,LR,1 + 5,1 + 2,0,0.0
+double,hover,LR,1 + 5,1 + 3,0,0.0
+double,hover,LR,1 + 5,1 + 4,0,0.0
+double,hover,LR,1 + 5,1 + 5,338,70.41666666666683
+double,hover,LR,1 + 5,1 + 6,0,0.0
+double,hover,LR,1 + 5,2 + 3,0,0.0
+double,hover,LR,1 + 5,2 + 4,0,0.0
+double,hover,LR,1 + 5,2 + 5,0,0.0
+double,hover,LR,1 + 5,2 + 6,0,0.0
+double,hover,LR,1 + 5,3 + 4,0,0.0
+double,hover,LR,1 + 5,3 + 5,0,0.0
+double,hover,LR,1 + 5,3 + 6,0,0.0
+double,hover,LR,1 + 5,4 + 5,0,0.0
+double,hover,LR,1 + 5,4 + 6,0,0.0
+double,hover,LR,1 + 5,5 + 6,0,0.0
+double,hover,LR,1 + 5,3+,0,0.0
+double,hover,LR,1 + 6,Healthy,3,0.6249999999999962
+double,hover,LR,1 + 6,Single,16,3.333333333333313
+double,hover,LR,1 + 6,1 + 2,0,0.0
+double,hover,LR,1 + 6,1 + 3,39,8.124999999999954
+double,hover,LR,1 + 6,1 + 4,0,0.0
+double,hover,LR,1 + 6,1 + 5,0,0.0
+double,hover,LR,1 + 6,1 + 6,397,82.70833333333343
+double,hover,LR,1 + 6,2 + 3,0,0.0
+double,hover,LR,1 + 6,2 + 4,0,0.0
+double,hover,LR,1 + 6,2 + 5,0,0.0
+double,hover,LR,1 + 6,2 + 6,0,0.0
+double,hover,LR,1 + 6,3 + 4,0,0.0
+double,hover,LR,1 + 6,3 + 5,0,0.0
+double,hover,LR,1 + 6,3 + 6,0,0.0
+double,hover,LR,1 + 6,4 + 5,0,0.0
+double,hover,LR,1 + 6,4 + 6,0,0.0
+double,hover,LR,1 + 6,5 + 6,0,0.0
+double,hover,LR,1 + 6,3+,25,5.208333333333303
+double,hover,LR,2 + 3,Healthy,106,22.083333333333304
+double,hover,LR,2 + 3,Single,201,41.87500000000006
+double,hover,LR,2 + 3,1 + 2,0,0.0
+double,hover,LR,2 + 3,1 + 3,0,0.0
+double,hover,LR,2 + 3,1 + 4,0,0.0
+double,hover,LR,2 + 3,1 + 5,0,0.0
+double,hover,LR,2 + 3,1 + 6,0,0.0
+double,hover,LR,2 + 3,2 + 3,173,36.041666666666636
+double,hover,LR,2 + 3,2 + 4,0,0.0
+double,hover,LR,2 + 3,2 + 5,0,0.0
+double,hover,LR,2 + 3,2 + 6,0,0.0
+double,hover,LR,2 + 3,3 + 4,0,0.0
+double,hover,LR,2 + 3,3 + 5,0,0.0
+double,hover,LR,2 + 3,3 + 6,0,0.0
+double,hover,LR,2 + 3,4 + 5,0,0.0
+double,hover,LR,2 + 3,4 + 6,0,0.0
+double,hover,LR,2 + 3,5 + 6,0,0.0
+double,hover,LR,2 + 3,3+,0,0.0
+double,hover,LR,2 + 4,Healthy,25,5.208333333333326
+double,hover,LR,2 + 4,Single,127,26.45833333333323
+double,hover,LR,2 + 4,1 + 2,0,0.0
+double,hover,LR,2 + 4,1 + 3,0,0.0
+double,hover,LR,2 + 4,1 + 4,0,0.0
+double,hover,LR,2 + 4,1 + 5,0,0.0
+double,hover,LR,2 + 4,1 + 6,0,0.0
+double,hover,LR,2 + 4,2 + 3,0,0.0
+double,hover,LR,2 + 4,2 + 4,272,56.666666666666806
+double,hover,LR,2 + 4,2 + 5,42,8.749999999999988
+double,hover,LR,2 + 4,2 + 6,0,0.0
+double,hover,LR,2 + 4,3 + 4,0,0.0
+double,hover,LR,2 + 4,3 + 5,0,0.0
+double,hover,LR,2 + 4,3 + 6,0,0.0
+double,hover,LR,2 + 4,4 + 5,0,0.0
+double,hover,LR,2 + 4,4 + 6,0,0.0
+double,hover,LR,2 + 4,5 + 6,0,0.0
+double,hover,LR,2 + 4,3+,14,2.9166666666666616
+double,hover,LR,2 + 5,Healthy,5,1.0416666666666639
+double,hover,LR,2 + 5,Single,276,57.50000000000011
+double,hover,LR,2 + 5,1 + 2,0,0.0
+double,hover,LR,2 + 5,1 + 3,0,0.0
+double,hover,LR,2 + 5,1 + 4,0,0.0
+double,hover,LR,2 + 5,1 + 5,0,0.0
+double,hover,LR,2 + 5,1 + 6,0,0.0
+double,hover,LR,2 + 5,2 + 3,0,0.0
+double,hover,LR,2 + 5,2 + 4,0,0.0
+double,hover,LR,2 + 5,2 + 5,194,40.41666666666657
+double,hover,LR,2 + 5,2 + 6,0,0.0
+double,hover,LR,2 + 5,3 + 4,0,0.0
+double,hover,LR,2 + 5,3 + 5,0,0.0
+double,hover,LR,2 + 5,3 + 6,0,0.0
+double,hover,LR,2 + 5,4 + 5,0,0.0
+double,hover,LR,2 + 5,4 + 6,0,0.0
+double,hover,LR,2 + 5,5 + 6,0,0.0
+double,hover,LR,2 + 5,3+,5,1.0416666666666639
+double,hover,LR,2 + 6,Healthy,103,21.458333333333197
+double,hover,LR,2 + 6,Single,29,6.041666666666643
+double,hover,LR,2 + 6,1 + 2,0,0.0
+double,hover,LR,2 + 6,1 + 3,0,0.0
+double,hover,LR,2 + 6,1 + 4,0,0.0
+double,hover,LR,2 + 6,1 + 5,0,0.0
+double,hover,LR,2 + 6,1 + 6,0,0.0
+double,hover,LR,2 + 6,2 + 3,0,0.0
+double,hover,LR,2 + 6,2 + 4,0,0.0
+double,hover,LR,2 + 6,2 + 5,0,0.0
+double,hover,LR,2 + 6,2 + 6,348,72.50000000000016
+double,hover,LR,2 + 6,3 + 4,0,0.0
+double,hover,LR,2 + 6,3 + 5,0,0.0
+double,hover,LR,2 + 6,3 + 6,0,0.0
+double,hover,LR,2 + 6,4 + 5,0,0.0
+double,hover,LR,2 + 6,4 + 6,0,0.0
+double,hover,LR,2 + 6,5 + 6,0,0.0
+double,hover,LR,2 + 6,3+,0,0.0
+double,hover,LR,3 + 4,Healthy,103,21.458333333333197
+double,hover,LR,3 + 4,Single,355,73.9583333333335
+double,hover,LR,3 + 4,1 + 2,0,0.0
+double,hover,LR,3 + 4,1 + 3,0,0.0
+double,hover,LR,3 + 4,1 + 4,0,0.0
+double,hover,LR,3 + 4,1 + 5,0,0.0
+double,hover,LR,3 + 4,1 + 6,0,0.0
+double,hover,LR,3 + 4,2 + 3,0,0.0
+double,hover,LR,3 + 4,2 + 4,0,0.0
+double,hover,LR,3 + 4,2 + 5,8,1.6666666666666594
+double,hover,LR,3 + 4,2 + 6,0,0.0
+double,hover,LR,3 + 4,3 + 4,0,0.0
+double,hover,LR,3 + 4,3 + 5,0,0.0
+double,hover,LR,3 + 4,3 + 6,0,0.0
+double,hover,LR,3 + 4,4 + 5,0,0.0
+double,hover,LR,3 + 4,4 + 6,0,0.0
+double,hover,LR,3 + 4,5 + 6,0,0.0
+double,hover,LR,3 + 4,3+,14,2.9166666666666545
+double,hover,LR,3 + 5,Healthy,3,0.6249999999999953
+double,hover,LR,3 + 5,Single,31,6.458333333333288
+double,hover,LR,3 + 5,1 + 2,0,0.0
+double,hover,LR,3 + 5,1 + 3,0,0.0
+double,hover,LR,3 + 5,1 + 4,0,0.0
+double,hover,LR,3 + 5,1 + 5,0,0.0
+double,hover,LR,3 + 5,1 + 6,0,0.0
+double,hover,LR,3 + 5,2 + 3,0,0.0
+double,hover,LR,3 + 5,2 + 4,0,0.0
+double,hover,LR,3 + 5,2 + 5,0,0.0
+double,hover,LR,3 + 5,2 + 6,0,0.0
+double,hover,LR,3 + 5,3 + 4,0,0.0
+double,hover,LR,3 + 5,3 + 5,446,92.91666666666673
+double,hover,LR,3 + 5,3 + 6,0,0.0
+double,hover,LR,3 + 5,4 + 5,0,0.0
+double,hover,LR,3 + 5,4 + 6,0,0.0
+double,hover,LR,3 + 5,5 + 6,0,0.0
+double,hover,LR,3 + 5,3+,0,0.0
+double,hover,LR,3 + 6,Healthy,3,0.6249999999999982
+double,hover,LR,3 + 6,Single,150,31.24999999999983
+double,hover,LR,3 + 6,1 + 2,0,0.0
+double,hover,LR,3 + 6,1 + 3,0,0.0
+double,hover,LR,3 + 6,1 + 4,0,0.0
+double,hover,LR,3 + 6,1 + 5,0,0.0
+double,hover,LR,3 + 6,1 + 6,0,0.0
+double,hover,LR,3 + 6,2 + 3,0,0.0
+double,hover,LR,3 + 6,2 + 4,0,0.0
+double,hover,LR,3 + 6,2 + 5,0,0.0
+double,hover,LR,3 + 6,2 + 6,2,0.41666666666666546
+double,hover,LR,3 + 6,3 + 4,0,0.0
+double,hover,LR,3 + 6,3 + 5,0,0.0
+double,hover,LR,3 + 6,3 + 6,316,65.83333333333351
+double,hover,LR,3 + 6,4 + 5,0,0.0
+double,hover,LR,3 + 6,4 + 6,0,0.0
+double,hover,LR,3 + 6,5 + 6,0,0.0
+double,hover,LR,3 + 6,3+,9,1.8749999999999944
+double,hover,LR,4 + 5,Healthy,3,0.6249999999999956
+double,hover,LR,4 + 5,Single,8,1.6666666666666545
+double,hover,LR,4 + 5,1 + 2,0,0.0
+double,hover,LR,4 + 5,1 + 3,0,0.0
+double,hover,LR,4 + 5,1 + 4,0,0.0
+double,hover,LR,4 + 5,1 + 5,0,0.0
+double,hover,LR,4 + 5,1 + 6,0,0.0
+double,hover,LR,4 + 5,2 + 3,0,0.0
+double,hover,LR,4 + 5,2 + 4,0,0.0
+double,hover,LR,4 + 5,2 + 5,0,0.0
+double,hover,LR,4 + 5,2 + 6,0,0.0
+double,hover,LR,4 + 5,3 + 4,0,0.0
+double,hover,LR,4 + 5,3 + 5,0,0.0
+double,hover,LR,4 + 5,3 + 6,0,0.0
+double,hover,LR,4 + 5,4 + 5,431,89.79166666666673
+double,hover,LR,4 + 5,4 + 6,0,0.0
+double,hover,LR,4 + 5,5 + 6,0,0.0
+double,hover,LR,4 + 5,3+,38,7.916666666666614
+double,hover,LR,4 + 6,Healthy,3,0.6249999999999949
+double,hover,LR,4 + 6,Single,6,1.2499999999999896
+double,hover,LR,4 + 6,1 + 2,0,0.0
+double,hover,LR,4 + 6,1 + 3,0,0.0
+double,hover,LR,4 + 6,1 + 4,0,0.0
+double,hover,LR,4 + 6,1 + 5,0,0.0
+double,hover,LR,4 + 6,1 + 6,0,0.0
+double,hover,LR,4 + 6,2 + 3,0,0.0
+double,hover,LR,4 + 6,2 + 4,0,0.0
+double,hover,LR,4 + 6,2 + 5,0,0.0
+double,hover,LR,4 + 6,2 + 6,0,0.0
+double,hover,LR,4 + 6,3 + 4,0,0.0
+double,hover,LR,4 + 6,3 + 5,0,0.0
+double,hover,LR,4 + 6,3 + 6,0,0.0
+double,hover,LR,4 + 6,4 + 5,0,0.0
+double,hover,LR,4 + 6,4 + 6,471,98.12500000000001
+double,hover,LR,4 + 6,5 + 6,0,0.0
+double,hover,LR,4 + 6,3+,0,0.0
+double,hover,LR,5 + 6,Healthy,4,0.8333333333333269
+double,hover,LR,5 + 6,Single,455,94.79166666666671
+double,hover,LR,5 + 6,1 + 2,0,0.0
+double,hover,LR,5 + 6,1 + 3,0,0.0
+double,hover,LR,5 + 6,1 + 4,0,0.0
+double,hover,LR,5 + 6,1 + 5,0,0.0
+double,hover,LR,5 + 6,1 + 6,0,0.0
+double,hover,LR,5 + 6,2 + 3,0,0.0
+double,hover,LR,5 + 6,2 + 4,0,0.0
+double,hover,LR,5 + 6,2 + 5,7,1.4583333333333217
+double,hover,LR,5 + 6,2 + 6,0,0.0
+double,hover,LR,5 + 6,3 + 4,0,0.0
+double,hover,LR,5 + 6,3 + 5,0,0.0
+double,hover,LR,5 + 6,3 + 6,0,0.0
+double,hover,LR,5 + 6,4 + 5,0,0.0
+double,hover,LR,5 + 6,4 + 6,0,0.0
+double,hover,LR,5 + 6,5 + 6,0,0.0
+double,hover,LR,5 + 6,3+,14,2.9166666666666443
+double,hover,RBF_SVM,1 + 2,Healthy,466,97.08333333333336
+double,hover,RBF_SVM,1 + 2,Single,10,2.083333333333316
+double,hover,RBF_SVM,1 + 2,1 + 2,0,0.0
+double,hover,RBF_SVM,1 + 2,1 + 3,0,0.0
+double,hover,RBF_SVM,1 + 2,1 + 4,0,0.0
+double,hover,RBF_SVM,1 + 2,1 + 5,0,0.0
+double,hover,RBF_SVM,1 + 2,1 + 6,1,0.20833333333333165
+double,hover,RBF_SVM,1 + 2,2 + 3,0,0.0
+double,hover,RBF_SVM,1 + 2,2 + 4,0,0.0
+double,hover,RBF_SVM,1 + 2,2 + 5,0,0.0
+double,hover,RBF_SVM,1 + 2,2 + 6,0,0.0
+double,hover,RBF_SVM,1 + 2,3 + 4,0,0.0
+double,hover,RBF_SVM,1 + 2,3 + 5,0,0.0
+double,hover,RBF_SVM,1 + 2,3 + 6,0,0.0
+double,hover,RBF_SVM,1 + 2,4 + 5,0,0.0
+double,hover,RBF_SVM,1 + 2,4 + 6,0,0.0
+double,hover,RBF_SVM,1 + 2,5 + 6,0,0.0
+double,hover,RBF_SVM,1 + 2,3+,3,0.624999999999995
+double,hover,RBF_SVM,1 + 3,Healthy,480,100.0
+double,hover,RBF_SVM,1 + 3,Single,0,0.0
+double,hover,RBF_SVM,1 + 3,1 + 2,0,0.0
+double,hover,RBF_SVM,1 + 3,1 + 3,0,0.0
+double,hover,RBF_SVM,1 + 3,1 + 4,0,0.0
+double,hover,RBF_SVM,1 + 3,1 + 5,0,0.0
+double,hover,RBF_SVM,1 + 3,1 + 6,0,0.0
+double,hover,RBF_SVM,1 + 3,2 + 3,0,0.0
+double,hover,RBF_SVM,1 + 3,2 + 4,0,0.0
+double,hover,RBF_SVM,1 + 3,2 + 5,0,0.0
+double,hover,RBF_SVM,1 + 3,2 + 6,0,0.0
+double,hover,RBF_SVM,1 + 3,3 + 4,0,0.0
+double,hover,RBF_SVM,1 + 3,3 + 5,0,0.0
+double,hover,RBF_SVM,1 + 3,3 + 6,0,0.0
+double,hover,RBF_SVM,1 + 3,4 + 5,0,0.0
+double,hover,RBF_SVM,1 + 3,4 + 6,0,0.0
+double,hover,RBF_SVM,1 + 3,5 + 6,0,0.0
+double,hover,RBF_SVM,1 + 3,3+,0,0.0
+double,hover,RBF_SVM,1 + 4,Healthy,479,99.79166666666667
+double,hover,RBF_SVM,1 + 4,Single,1,0.20833333333333154
+double,hover,RBF_SVM,1 + 4,1 + 2,0,0.0
+double,hover,RBF_SVM,1 + 4,1 + 3,0,0.0
+double,hover,RBF_SVM,1 + 4,1 + 4,0,0.0
+double,hover,RBF_SVM,1 + 4,1 + 5,0,0.0
+double,hover,RBF_SVM,1 + 4,1 + 6,0,0.0
+double,hover,RBF_SVM,1 + 4,2 + 3,0,0.0
+double,hover,RBF_SVM,1 + 4,2 + 4,0,0.0
+double,hover,RBF_SVM,1 + 4,2 + 5,0,0.0
+double,hover,RBF_SVM,1 + 4,2 + 6,0,0.0
+double,hover,RBF_SVM,1 + 4,3 + 4,0,0.0
+double,hover,RBF_SVM,1 + 4,3 + 5,0,0.0
+double,hover,RBF_SVM,1 + 4,3 + 6,0,0.0
+double,hover,RBF_SVM,1 + 4,4 + 5,0,0.0
+double,hover,RBF_SVM,1 + 4,4 + 6,0,0.0
+double,hover,RBF_SVM,1 + 4,5 + 6,0,0.0
+double,hover,RBF_SVM,1 + 4,3+,0,0.0
+double,hover,RBF_SVM,1 + 5,Healthy,480,100.0
+double,hover,RBF_SVM,1 + 5,Single,0,0.0
+double,hover,RBF_SVM,1 + 5,1 + 2,0,0.0
+double,hover,RBF_SVM,1 + 5,1 + 3,0,0.0
+double,hover,RBF_SVM,1 + 5,1 + 4,0,0.0
+double,hover,RBF_SVM,1 + 5,1 + 5,0,0.0
+double,hover,RBF_SVM,1 + 5,1 + 6,0,0.0
+double,hover,RBF_SVM,1 + 5,2 + 3,0,0.0
+double,hover,RBF_SVM,1 + 5,2 + 4,0,0.0
+double,hover,RBF_SVM,1 + 5,2 + 5,0,0.0
+double,hover,RBF_SVM,1 + 5,2 + 6,0,0.0
+double,hover,RBF_SVM,1 + 5,3 + 4,0,0.0
+double,hover,RBF_SVM,1 + 5,3 + 5,0,0.0
+double,hover,RBF_SVM,1 + 5,3 + 6,0,0.0
+double,hover,RBF_SVM,1 + 5,4 + 5,0,0.0
+double,hover,RBF_SVM,1 + 5,4 + 6,0,0.0
+double,hover,RBF_SVM,1 + 5,5 + 6,0,0.0
+double,hover,RBF_SVM,1 + 5,3+,0,0.0
+double,hover,RBF_SVM,1 + 6,Healthy,476,99.16666666666666
+double,hover,RBF_SVM,1 + 6,Single,2,0.4166666666666631
+double,hover,RBF_SVM,1 + 6,1 + 2,0,0.0
+double,hover,RBF_SVM,1 + 6,1 + 3,0,0.0
+double,hover,RBF_SVM,1 + 6,1 + 4,0,0.0
+double,hover,RBF_SVM,1 + 6,1 + 5,0,0.0
+double,hover,RBF_SVM,1 + 6,1 + 6,2,0.4166666666666631
+double,hover,RBF_SVM,1 + 6,2 + 3,0,0.0
+double,hover,RBF_SVM,1 + 6,2 + 4,0,0.0
+double,hover,RBF_SVM,1 + 6,2 + 5,0,0.0
+double,hover,RBF_SVM,1 + 6,2 + 6,0,0.0
+double,hover,RBF_SVM,1 + 6,3 + 4,0,0.0
+double,hover,RBF_SVM,1 + 6,3 + 5,0,0.0
+double,hover,RBF_SVM,1 + 6,3 + 6,0,0.0
+double,hover,RBF_SVM,1 + 6,4 + 5,0,0.0
+double,hover,RBF_SVM,1 + 6,4 + 6,0,0.0
+double,hover,RBF_SVM,1 + 6,5 + 6,0,0.0
+double,hover,RBF_SVM,1 + 6,3+,0,0.0
+double,hover,RBF_SVM,2 + 3,Healthy,479,99.79166666666667
+double,hover,RBF_SVM,2 + 3,Single,0,0.0
+double,hover,RBF_SVM,2 + 3,1 + 2,0,0.0
+double,hover,RBF_SVM,2 + 3,1 + 3,0,0.0
+double,hover,RBF_SVM,2 + 3,1 + 4,0,0.0
+double,hover,RBF_SVM,2 + 3,1 + 5,0,0.0
+double,hover,RBF_SVM,2 + 3,1 + 6,0,0.0
+double,hover,RBF_SVM,2 + 3,2 + 3,1,0.20833333333333154
+double,hover,RBF_SVM,2 + 3,2 + 4,0,0.0
+double,hover,RBF_SVM,2 + 3,2 + 5,0,0.0
+double,hover,RBF_SVM,2 + 3,2 + 6,0,0.0
+double,hover,RBF_SVM,2 + 3,3 + 4,0,0.0
+double,hover,RBF_SVM,2 + 3,3 + 5,0,0.0
+double,hover,RBF_SVM,2 + 3,3 + 6,0,0.0
+double,hover,RBF_SVM,2 + 3,4 + 5,0,0.0
+double,hover,RBF_SVM,2 + 3,4 + 6,0,0.0
+double,hover,RBF_SVM,2 + 3,5 + 6,0,0.0
+double,hover,RBF_SVM,2 + 3,3+,0,0.0
+double,hover,RBF_SVM,2 + 4,Healthy,478,99.58333333333333
+double,hover,RBF_SVM,2 + 4,Single,1,0.20833333333333154
+double,hover,RBF_SVM,2 + 4,1 + 2,0,0.0
+double,hover,RBF_SVM,2 + 4,1 + 3,0,0.0
+double,hover,RBF_SVM,2 + 4,1 + 4,0,0.0
+double,hover,RBF_SVM,2 + 4,1 + 5,0,0.0
+double,hover,RBF_SVM,2 + 4,1 + 6,0,0.0
+double,hover,RBF_SVM,2 + 4,2 + 3,0,0.0
+double,hover,RBF_SVM,2 + 4,2 + 4,0,0.0
+double,hover,RBF_SVM,2 + 4,2 + 5,0,0.0
+double,hover,RBF_SVM,2 + 4,2 + 6,1,0.20833333333333154
+double,hover,RBF_SVM,2 + 4,3 + 4,0,0.0
+double,hover,RBF_SVM,2 + 4,3 + 5,0,0.0
+double,hover,RBF_SVM,2 + 4,3 + 6,0,0.0
+double,hover,RBF_SVM,2 + 4,4 + 5,0,0.0
+double,hover,RBF_SVM,2 + 4,4 + 6,0,0.0
+double,hover,RBF_SVM,2 + 4,5 + 6,0,0.0
+double,hover,RBF_SVM,2 + 4,3+,0,0.0
+double,hover,RBF_SVM,2 + 5,Healthy,478,99.58333333333333
+double,hover,RBF_SVM,2 + 5,Single,1,0.20833333333333154
+double,hover,RBF_SVM,2 + 5,1 + 2,0,0.0
+double,hover,RBF_SVM,2 + 5,1 + 3,0,0.0
+double,hover,RBF_SVM,2 + 5,1 + 4,0,0.0
+double,hover,RBF_SVM,2 + 5,1 + 5,0,0.0
+double,hover,RBF_SVM,2 + 5,1 + 6,0,0.0
+double,hover,RBF_SVM,2 + 5,2 + 3,1,0.20833333333333154
+double,hover,RBF_SVM,2 + 5,2 + 4,0,0.0
+double,hover,RBF_SVM,2 + 5,2 + 5,0,0.0
+double,hover,RBF_SVM,2 + 5,2 + 6,0,0.0
+double,hover,RBF_SVM,2 + 5,3 + 4,0,0.0
+double,hover,RBF_SVM,2 + 5,3 + 5,0,0.0
+double,hover,RBF_SVM,2 + 5,3 + 6,0,0.0
+double,hover,RBF_SVM,2 + 5,4 + 5,0,0.0
+double,hover,RBF_SVM,2 + 5,4 + 6,0,0.0
+double,hover,RBF_SVM,2 + 5,5 + 6,0,0.0
+double,hover,RBF_SVM,2 + 5,3+,0,0.0
+double,hover,RBF_SVM,2 + 6,Healthy,479,99.79166666666667
+double,hover,RBF_SVM,2 + 6,Single,1,0.20833333333333154
+double,hover,RBF_SVM,2 + 6,1 + 2,0,0.0
+double,hover,RBF_SVM,2 + 6,1 + 3,0,0.0
+double,hover,RBF_SVM,2 + 6,1 + 4,0,0.0
+double,hover,RBF_SVM,2 + 6,1 + 5,0,0.0
+double,hover,RBF_SVM,2 + 6,1 + 6,0,0.0
+double,hover,RBF_SVM,2 + 6,2 + 3,0,0.0
+double,hover,RBF_SVM,2 + 6,2 + 4,0,0.0
+double,hover,RBF_SVM,2 + 6,2 + 5,0,0.0
+double,hover,RBF_SVM,2 + 6,2 + 6,0,0.0
+double,hover,RBF_SVM,2 + 6,3 + 4,0,0.0
+double,hover,RBF_SVM,2 + 6,3 + 5,0,0.0
+double,hover,RBF_SVM,2 + 6,3 + 6,0,0.0
+double,hover,RBF_SVM,2 + 6,4 + 5,0,0.0
+double,hover,RBF_SVM,2 + 6,4 + 6,0,0.0
+double,hover,RBF_SVM,2 + 6,5 + 6,0,0.0
+double,hover,RBF_SVM,2 + 6,3+,0,0.0
+double,hover,RBF_SVM,3 + 4,Healthy,224,46.666666666666636
+double,hover,RBF_SVM,3 + 4,Single,249,51.87500000000003
+double,hover,RBF_SVM,3 + 4,1 + 2,0,0.0
+double,hover,RBF_SVM,3 + 4,1 + 3,0,0.0
+double,hover,RBF_SVM,3 + 4,1 + 4,0,0.0
+double,hover,RBF_SVM,3 + 4,1 + 5,0,0.0
+double,hover,RBF_SVM,3 + 4,1 + 6,0,0.0
+double,hover,RBF_SVM,3 + 4,2 + 3,0,0.0
+double,hover,RBF_SVM,3 + 4,2 + 4,0,0.0
+double,hover,RBF_SVM,3 + 4,2 + 5,0,0.0
+double,hover,RBF_SVM,3 + 4,2 + 6,0,0.0
+double,hover,RBF_SVM,3 + 4,3 + 4,0,0.0
+double,hover,RBF_SVM,3 + 4,3 + 5,0,0.0
+double,hover,RBF_SVM,3 + 4,3 + 6,5,1.0416666666666636
+double,hover,RBF_SVM,3 + 4,4 + 5,0,0.0
+double,hover,RBF_SVM,3 + 4,4 + 6,0,0.0
+double,hover,RBF_SVM,3 + 4,5 + 6,0,0.0
+double,hover,RBF_SVM,3 + 4,3+,2,0.4166666666666655
+double,hover,RBF_SVM,3 + 5,Healthy,479,99.79166666666667
+double,hover,RBF_SVM,3 + 5,Single,1,0.20833333333333154
+double,hover,RBF_SVM,3 + 5,1 + 2,0,0.0
+double,hover,RBF_SVM,3 + 5,1 + 3,0,0.0
+double,hover,RBF_SVM,3 + 5,1 + 4,0,0.0
+double,hover,RBF_SVM,3 + 5,1 + 5,0,0.0
+double,hover,RBF_SVM,3 + 5,1 + 6,0,0.0
+double,hover,RBF_SVM,3 + 5,2 + 3,0,0.0
+double,hover,RBF_SVM,3 + 5,2 + 4,0,0.0
+double,hover,RBF_SVM,3 + 5,2 + 5,0,0.0
+double,hover,RBF_SVM,3 + 5,2 + 6,0,0.0
+double,hover,RBF_SVM,3 + 5,3 + 4,0,0.0
+double,hover,RBF_SVM,3 + 5,3 + 5,0,0.0
+double,hover,RBF_SVM,3 + 5,3 + 6,0,0.0
+double,hover,RBF_SVM,3 + 5,4 + 5,0,0.0
+double,hover,RBF_SVM,3 + 5,4 + 6,0,0.0
+double,hover,RBF_SVM,3 + 5,5 + 6,0,0.0
+double,hover,RBF_SVM,3 + 5,3+,0,0.0
+double,hover,RBF_SVM,3 + 6,Healthy,476,99.16666666666669
+double,hover,RBF_SVM,3 + 6,Single,0,0.0
+double,hover,RBF_SVM,3 + 6,1 + 2,0,0.0
+double,hover,RBF_SVM,3 + 6,1 + 3,0,0.0
+double,hover,RBF_SVM,3 + 6,1 + 4,0,0.0
+double,hover,RBF_SVM,3 + 6,1 + 5,0,0.0
+double,hover,RBF_SVM,3 + 6,1 + 6,0,0.0
+double,hover,RBF_SVM,3 + 6,2 + 3,0,0.0
+double,hover,RBF_SVM,3 + 6,2 + 4,0,0.0
+double,hover,RBF_SVM,3 + 6,2 + 5,0,0.0
+double,hover,RBF_SVM,3 + 6,2 + 6,0,0.0
+double,hover,RBF_SVM,3 + 6,3 + 4,0,0.0
+double,hover,RBF_SVM,3 + 6,3 + 5,0,0.0
+double,hover,RBF_SVM,3 + 6,3 + 6,0,0.0
+double,hover,RBF_SVM,3 + 6,4 + 5,0,0.0
+double,hover,RBF_SVM,3 + 6,4 + 6,0,0.0
+double,hover,RBF_SVM,3 + 6,5 + 6,0,0.0
+double,hover,RBF_SVM,3 + 6,3+,4,0.8333333333333264
+double,hover,RBF_SVM,4 + 5,Healthy,478,99.58333333333333
+double,hover,RBF_SVM,4 + 5,Single,2,0.4166666666666631
+double,hover,RBF_SVM,4 + 5,1 + 2,0,0.0
+double,hover,RBF_SVM,4 + 5,1 + 3,0,0.0
+double,hover,RBF_SVM,4 + 5,1 + 4,0,0.0
+double,hover,RBF_SVM,4 + 5,1 + 5,0,0.0
+double,hover,RBF_SVM,4 + 5,1 + 6,0,0.0
+double,hover,RBF_SVM,4 + 5,2 + 3,0,0.0
+double,hover,RBF_SVM,4 + 5,2 + 4,0,0.0
+double,hover,RBF_SVM,4 + 5,2 + 5,0,0.0
+double,hover,RBF_SVM,4 + 5,2 + 6,0,0.0
+double,hover,RBF_SVM,4 + 5,3 + 4,0,0.0
+double,hover,RBF_SVM,4 + 5,3 + 5,0,0.0
+double,hover,RBF_SVM,4 + 5,3 + 6,0,0.0
+double,hover,RBF_SVM,4 + 5,4 + 5,0,0.0
+double,hover,RBF_SVM,4 + 5,4 + 6,0,0.0
+double,hover,RBF_SVM,4 + 5,5 + 6,0,0.0
+double,hover,RBF_SVM,4 + 5,3+,0,0.0
+double,hover,RBF_SVM,4 + 6,Healthy,476,99.16666666666669
+double,hover,RBF_SVM,4 + 6,Single,3,0.6249999999999948
+double,hover,RBF_SVM,4 + 6,1 + 2,0,0.0
+double,hover,RBF_SVM,4 + 6,1 + 3,0,0.0
+double,hover,RBF_SVM,4 + 6,1 + 4,0,0.0
+double,hover,RBF_SVM,4 + 6,1 + 5,0,0.0
+double,hover,RBF_SVM,4 + 6,1 + 6,0,0.0
+double,hover,RBF_SVM,4 + 6,2 + 3,0,0.0
+double,hover,RBF_SVM,4 + 6,2 + 4,0,0.0
+double,hover,RBF_SVM,4 + 6,2 + 5,0,0.0
+double,hover,RBF_SVM,4 + 6,2 + 6,0,0.0
+double,hover,RBF_SVM,4 + 6,3 + 4,0,0.0
+double,hover,RBF_SVM,4 + 6,3 + 5,0,0.0
+double,hover,RBF_SVM,4 + 6,3 + 6,0,0.0
+double,hover,RBF_SVM,4 + 6,4 + 5,0,0.0
+double,hover,RBF_SVM,4 + 6,4 + 6,1,0.2083333333333316
+double,hover,RBF_SVM,4 + 6,5 + 6,0,0.0
+double,hover,RBF_SVM,4 + 6,3+,0,0.0
+double,hover,RBF_SVM,5 + 6,Healthy,187,38.95833333333322
+double,hover,RBF_SVM,5 + 6,Single,284,59.16666666666679
+double,hover,RBF_SVM,5 + 6,1 + 2,0,0.0
+double,hover,RBF_SVM,5 + 6,1 + 3,0,0.0
+double,hover,RBF_SVM,5 + 6,1 + 4,0,0.0
+double,hover,RBF_SVM,5 + 6,1 + 5,0,0.0
+double,hover,RBF_SVM,5 + 6,1 + 6,5,1.0416666666666639
+double,hover,RBF_SVM,5 + 6,2 + 3,0,0.0
+double,hover,RBF_SVM,5 + 6,2 + 4,0,0.0
+double,hover,RBF_SVM,5 + 6,2 + 5,0,0.0
+double,hover,RBF_SVM,5 + 6,2 + 6,0,0.0
+double,hover,RBF_SVM,5 + 6,3 + 4,0,0.0
+double,hover,RBF_SVM,5 + 6,3 + 5,0,0.0
+double,hover,RBF_SVM,5 + 6,3 + 6,1,0.20833333333333282
+double,hover,RBF_SVM,5 + 6,4 + 5,0,0.0
+double,hover,RBF_SVM,5 + 6,4 + 6,0,0.0
+double,hover,RBF_SVM,5 + 6,5 + 6,0,0.0
+double,hover,RBF_SVM,5 + 6,3+,3,0.6249999999999983
+double,hover,RF,1 + 2,Healthy,480,100.0
+double,hover,RF,1 + 2,Single,0,0.0
+double,hover,RF,1 + 2,1 + 2,0,0.0
+double,hover,RF,1 + 2,1 + 3,0,0.0
+double,hover,RF,1 + 2,1 + 4,0,0.0
+double,hover,RF,1 + 2,1 + 5,0,0.0
+double,hover,RF,1 + 2,1 + 6,0,0.0
+double,hover,RF,1 + 2,2 + 3,0,0.0
+double,hover,RF,1 + 2,2 + 4,0,0.0
+double,hover,RF,1 + 2,2 + 5,0,0.0
+double,hover,RF,1 + 2,2 + 6,0,0.0
+double,hover,RF,1 + 2,3 + 4,0,0.0
+double,hover,RF,1 + 2,3 + 5,0,0.0
+double,hover,RF,1 + 2,3 + 6,0,0.0
+double,hover,RF,1 + 2,4 + 5,0,0.0
+double,hover,RF,1 + 2,4 + 6,0,0.0
+double,hover,RF,1 + 2,5 + 6,0,0.0
+double,hover,RF,1 + 2,3+,0,0.0
+double,hover,RF,1 + 3,Healthy,13,2.7083333333333113
+double,hover,RF,1 + 3,Single,1,0.20833333333333165
+double,hover,RF,1 + 3,1 + 2,0,0.0
+double,hover,RF,1 + 3,1 + 3,466,97.08333333333336
+double,hover,RF,1 + 3,1 + 4,0,0.0
+double,hover,RF,1 + 3,1 + 5,0,0.0
+double,hover,RF,1 + 3,1 + 6,0,0.0
+double,hover,RF,1 + 3,2 + 3,0,0.0
+double,hover,RF,1 + 3,2 + 4,0,0.0
+double,hover,RF,1 + 3,2 + 5,0,0.0
+double,hover,RF,1 + 3,2 + 6,0,0.0
+double,hover,RF,1 + 3,3 + 4,0,0.0
+double,hover,RF,1 + 3,3 + 5,0,0.0
+double,hover,RF,1 + 3,3 + 6,0,0.0
+double,hover,RF,1 + 3,4 + 5,0,0.0
+double,hover,RF,1 + 3,4 + 6,0,0.0
+double,hover,RF,1 + 3,5 + 6,0,0.0
+double,hover,RF,1 + 3,3+,0,0.0
+double,hover,RF,1 + 4,Healthy,5,1.0416666666666579
+double,hover,RF,1 + 4,Single,0,0.0
+double,hover,RF,1 + 4,1 + 2,0,0.0
+double,hover,RF,1 + 4,1 + 3,0,0.0
+double,hover,RF,1 + 4,1 + 4,475,98.95833333333334
+double,hover,RF,1 + 4,1 + 5,0,0.0
+double,hover,RF,1 + 4,1 + 6,0,0.0
+double,hover,RF,1 + 4,2 + 3,0,0.0
+double,hover,RF,1 + 4,2 + 4,0,0.0
+double,hover,RF,1 + 4,2 + 5,0,0.0
+double,hover,RF,1 + 4,2 + 6,0,0.0
+double,hover,RF,1 + 4,3 + 4,0,0.0
+double,hover,RF,1 + 4,3 + 5,0,0.0
+double,hover,RF,1 + 4,3 + 6,0,0.0
+double,hover,RF,1 + 4,4 + 5,0,0.0
+double,hover,RF,1 + 4,4 + 6,0,0.0
+double,hover,RF,1 + 4,5 + 6,0,0.0
+double,hover,RF,1 + 4,3+,0,0.0
+double,hover,RF,1 + 5,Healthy,3,0.6249999999999948
+double,hover,RF,1 + 5,Single,1,0.2083333333333316
+double,hover,RF,1 + 5,1 + 2,0,0.0
+double,hover,RF,1 + 5,1 + 3,0,0.0
+double,hover,RF,1 + 5,1 + 4,0,0.0
+double,hover,RF,1 + 5,1 + 5,476,99.16666666666669
+double,hover,RF,1 + 5,1 + 6,0,0.0
+double,hover,RF,1 + 5,2 + 3,0,0.0
+double,hover,RF,1 + 5,2 + 4,0,0.0
+double,hover,RF,1 + 5,2 + 5,0,0.0
+double,hover,RF,1 + 5,2 + 6,0,0.0
+double,hover,RF,1 + 5,3 + 4,0,0.0
+double,hover,RF,1 + 5,3 + 5,0,0.0
+double,hover,RF,1 + 5,3 + 6,0,0.0
+double,hover,RF,1 + 5,4 + 5,0,0.0
+double,hover,RF,1 + 5,4 + 6,0,0.0
+double,hover,RF,1 + 5,5 + 6,0,0.0
+double,hover,RF,1 + 5,3+,0,0.0
+double,hover,RF,1 + 6,Healthy,8,1.6666666666666532
+double,hover,RF,1 + 6,Single,13,2.7083333333333117
+double,hover,RF,1 + 6,1 + 2,0,0.0
+double,hover,RF,1 + 6,1 + 3,0,0.0
+double,hover,RF,1 + 6,1 + 4,0,0.0
+double,hover,RF,1 + 6,1 + 5,0,0.0
+double,hover,RF,1 + 6,1 + 6,459,95.62500000000003
+double,hover,RF,1 + 6,2 + 3,0,0.0
+double,hover,RF,1 + 6,2 + 4,0,0.0
+double,hover,RF,1 + 6,2 + 5,0,0.0
+double,hover,RF,1 + 6,2 + 6,0,0.0
+double,hover,RF,1 + 6,3 + 4,0,0.0
+double,hover,RF,1 + 6,3 + 5,0,0.0
+double,hover,RF,1 + 6,3 + 6,0,0.0
+double,hover,RF,1 + 6,4 + 5,0,0.0
+double,hover,RF,1 + 6,4 + 6,0,0.0
+double,hover,RF,1 + 6,5 + 6,0,0.0
+double,hover,RF,1 + 6,3+,0,0.0
+double,hover,RF,2 + 3,Healthy,4,0.8333333333333264
+double,hover,RF,2 + 3,Single,2,0.4166666666666632
+double,hover,RF,2 + 3,1 + 2,0,0.0
+double,hover,RF,2 + 3,1 + 3,0,0.0
+double,hover,RF,2 + 3,1 + 4,0,0.0
+double,hover,RF,2 + 3,1 + 5,0,0.0
+double,hover,RF,2 + 3,1 + 6,0,0.0
+double,hover,RF,2 + 3,2 + 3,474,98.75
+double,hover,RF,2 + 3,2 + 4,0,0.0
+double,hover,RF,2 + 3,2 + 5,0,0.0
+double,hover,RF,2 + 3,2 + 6,0,0.0
+double,hover,RF,2 + 3,3 + 4,0,0.0
+double,hover,RF,2 + 3,3 + 5,0,0.0
+double,hover,RF,2 + 3,3 + 6,0,0.0
+double,hover,RF,2 + 3,4 + 5,0,0.0
+double,hover,RF,2 + 3,4 + 6,0,0.0
+double,hover,RF,2 + 3,5 + 6,0,0.0
+double,hover,RF,2 + 3,3+,0,0.0
+double,hover,RF,2 + 4,Healthy,9,1.8749999999999847
+double,hover,RF,2 + 4,Single,9,1.8749999999999847
+double,hover,RF,2 + 4,1 + 2,0,0.0
+double,hover,RF,2 + 4,1 + 3,0,0.0
+double,hover,RF,2 + 4,1 + 4,0,0.0
+double,hover,RF,2 + 4,1 + 5,0,0.0
+double,hover,RF,2 + 4,1 + 6,0,0.0
+double,hover,RF,2 + 4,2 + 3,0,0.0
+double,hover,RF,2 + 4,2 + 4,462,96.25000000000003
+double,hover,RF,2 + 4,2 + 5,0,0.0
+double,hover,RF,2 + 4,2 + 6,0,0.0
+double,hover,RF,2 + 4,3 + 4,0,0.0
+double,hover,RF,2 + 4,3 + 5,0,0.0
+double,hover,RF,2 + 4,3 + 6,0,0.0
+double,hover,RF,2 + 4,4 + 5,0,0.0
+double,hover,RF,2 + 4,4 + 6,0,0.0
+double,hover,RF,2 + 4,5 + 6,0,0.0
+double,hover,RF,2 + 4,3+,0,0.0
+double,hover,RF,2 + 5,Healthy,9,1.8749999999999847
+double,hover,RF,2 + 5,Single,8,1.6666666666666532
+double,hover,RF,2 + 5,1 + 2,0,0.0
+double,hover,RF,2 + 5,1 + 3,0,0.0
+double,hover,RF,2 + 5,1 + 4,0,0.0
+double,hover,RF,2 + 5,1 + 5,0,0.0
+double,hover,RF,2 + 5,1 + 6,0,0.0
+double,hover,RF,2 + 5,2 + 3,0,0.0
+double,hover,RF,2 + 5,2 + 4,0,0.0
+double,hover,RF,2 + 5,2 + 5,463,96.45833333333337
+double,hover,RF,2 + 5,2 + 6,0,0.0
+double,hover,RF,2 + 5,3 + 4,0,0.0
+double,hover,RF,2 + 5,3 + 5,0,0.0
+double,hover,RF,2 + 5,3 + 6,0,0.0
+double,hover,RF,2 + 5,4 + 5,0,0.0
+double,hover,RF,2 + 5,4 + 6,0,0.0
+double,hover,RF,2 + 5,5 + 6,0,0.0
+double,hover,RF,2 + 5,3+,0,0.0
+double,hover,RF,2 + 6,Healthy,4,0.8333333333333264
+double,hover,RF,2 + 6,Single,1,0.2083333333333316
+double,hover,RF,2 + 6,1 + 2,0,0.0
+double,hover,RF,2 + 6,1 + 3,0,0.0
+double,hover,RF,2 + 6,1 + 4,0,0.0
+double,hover,RF,2 + 6,1 + 5,0,0.0
+double,hover,RF,2 + 6,1 + 6,0,0.0
+double,hover,RF,2 + 6,2 + 3,0,0.0
+double,hover,RF,2 + 6,2 + 4,0,0.0
+double,hover,RF,2 + 6,2 + 5,0,0.0
+double,hover,RF,2 + 6,2 + 6,475,98.95833333333334
+double,hover,RF,2 + 6,3 + 4,0,0.0
+double,hover,RF,2 + 6,3 + 5,0,0.0
+double,hover,RF,2 + 6,3 + 6,0,0.0
+double,hover,RF,2 + 6,4 + 5,0,0.0
+double,hover,RF,2 + 6,4 + 6,0,0.0
+double,hover,RF,2 + 6,5 + 6,0,0.0
+double,hover,RF,2 + 6,3+,0,0.0
+double,hover,RF,3 + 4,Healthy,109,22.708333333333176
+double,hover,RF,3 + 4,Single,371,77.29166666666683
+double,hover,RF,3 + 4,1 + 2,0,0.0
+double,hover,RF,3 + 4,1 + 3,0,0.0
+double,hover,RF,3 + 4,1 + 4,0,0.0
+double,hover,RF,3 + 4,1 + 5,0,0.0
+double,hover,RF,3 + 4,1 + 6,0,0.0
+double,hover,RF,3 + 4,2 + 3,0,0.0
+double,hover,RF,3 + 4,2 + 4,0,0.0
+double,hover,RF,3 + 4,2 + 5,0,0.0
+double,hover,RF,3 + 4,2 + 6,0,0.0
+double,hover,RF,3 + 4,3 + 4,0,0.0
+double,hover,RF,3 + 4,3 + 5,0,0.0
+double,hover,RF,3 + 4,3 + 6,0,0.0
+double,hover,RF,3 + 4,4 + 5,0,0.0
+double,hover,RF,3 + 4,4 + 6,0,0.0
+double,hover,RF,3 + 4,5 + 6,0,0.0
+double,hover,RF,3 + 4,3+,0,0.0
+double,hover,RF,3 + 5,Healthy,3,0.6249999999999948
+double,hover,RF,3 + 5,Single,2,0.4166666666666632
+double,hover,RF,3 + 5,1 + 2,0,0.0
+double,hover,RF,3 + 5,1 + 3,0,0.0
+double,hover,RF,3 + 5,1 + 4,0,0.0
+double,hover,RF,3 + 5,1 + 5,0,0.0
+double,hover,RF,3 + 5,1 + 6,0,0.0
+double,hover,RF,3 + 5,2 + 3,0,0.0
+double,hover,RF,3 + 5,2 + 4,0,0.0
+double,hover,RF,3 + 5,2 + 5,0,0.0
+double,hover,RF,3 + 5,2 + 6,0,0.0
+double,hover,RF,3 + 5,3 + 4,0,0.0
+double,hover,RF,3 + 5,3 + 5,475,98.95833333333334
+double,hover,RF,3 + 5,3 + 6,0,0.0
+double,hover,RF,3 + 5,4 + 5,0,0.0
+double,hover,RF,3 + 5,4 + 6,0,0.0
+double,hover,RF,3 + 5,5 + 6,0,0.0
+double,hover,RF,3 + 5,3+,0,0.0
+double,hover,RF,3 + 6,Healthy,25,5.208333333333299
+double,hover,RF,3 + 6,Single,39,8.124999999999948
+double,hover,RF,3 + 6,1 + 2,0,0.0
+double,hover,RF,3 + 6,1 + 3,0,0.0
+double,hover,RF,3 + 6,1 + 4,0,0.0
+double,hover,RF,3 + 6,1 + 5,0,0.0
+double,hover,RF,3 + 6,1 + 6,0,0.0
+double,hover,RF,3 + 6,2 + 3,0,0.0
+double,hover,RF,3 + 6,2 + 4,0,0.0
+double,hover,RF,3 + 6,2 + 5,0,0.0
+double,hover,RF,3 + 6,2 + 6,0,0.0
+double,hover,RF,3 + 6,3 + 4,0,0.0
+double,hover,RF,3 + 6,3 + 5,0,0.0
+double,hover,RF,3 + 6,3 + 6,416,86.66666666666674
+double,hover,RF,3 + 6,4 + 5,0,0.0
+double,hover,RF,3 + 6,4 + 6,0,0.0
+double,hover,RF,3 + 6,5 + 6,0,0.0
+double,hover,RF,3 + 6,3+,0,0.0
+double,hover,RF,4 + 5,Healthy,12,2.499999999999981
+double,hover,RF,4 + 5,Single,21,4.374999999999967
+double,hover,RF,4 + 5,1 + 2,0,0.0
+double,hover,RF,4 + 5,1 + 3,0,0.0
+double,hover,RF,4 + 5,1 + 4,0,0.0
+double,hover,RF,4 + 5,1 + 5,0,0.0
+double,hover,RF,4 + 5,1 + 6,0,0.0
+double,hover,RF,4 + 5,2 + 3,0,0.0
+double,hover,RF,4 + 5,2 + 4,0,0.0
+double,hover,RF,4 + 5,2 + 5,0,0.0
+double,hover,RF,4 + 5,2 + 6,0,0.0
+double,hover,RF,4 + 5,3 + 4,0,0.0
+double,hover,RF,4 + 5,3 + 5,0,0.0
+double,hover,RF,4 + 5,3 + 6,0,0.0
+double,hover,RF,4 + 5,4 + 5,447,93.12500000000004
+double,hover,RF,4 + 5,4 + 6,0,0.0
+double,hover,RF,4 + 5,5 + 6,0,0.0
+double,hover,RF,4 + 5,3+,0,0.0
+double,hover,RF,4 + 6,Healthy,5,1.0416666666666579
+double,hover,RF,4 + 6,Single,0,0.0
+double,hover,RF,4 + 6,1 + 2,0,0.0
+double,hover,RF,4 + 6,1 + 3,0,0.0
+double,hover,RF,4 + 6,1 + 4,0,0.0
+double,hover,RF,4 + 6,1 + 5,0,0.0
+double,hover,RF,4 + 6,1 + 6,0,0.0
+double,hover,RF,4 + 6,2 + 3,0,0.0
+double,hover,RF,4 + 6,2 + 4,0,0.0
+double,hover,RF,4 + 6,2 + 5,0,0.0
+double,hover,RF,4 + 6,2 + 6,0,0.0
+double,hover,RF,4 + 6,3 + 4,0,0.0
+double,hover,RF,4 + 6,3 + 5,0,0.0
+double,hover,RF,4 + 6,3 + 6,0,0.0
+double,hover,RF,4 + 6,4 + 5,0,0.0
+double,hover,RF,4 + 6,4 + 6,475,98.95833333333334
+double,hover,RF,4 + 6,5 + 6,0,0.0
+double,hover,RF,4 + 6,3+,0,0.0
+double,hover,RF,5 + 6,Healthy,115,23.95833333333317
+double,hover,RF,5 + 6,Single,365,76.04166666666683
+double,hover,RF,5 + 6,1 + 2,0,0.0
+double,hover,RF,5 + 6,1 + 3,0,0.0
+double,hover,RF,5 + 6,1 + 4,0,0.0
+double,hover,RF,5 + 6,1 + 5,0,0.0
+double,hover,RF,5 + 6,1 + 6,0,0.0
+double,hover,RF,5 + 6,2 + 3,0,0.0
+double,hover,RF,5 + 6,2 + 4,0,0.0
+double,hover,RF,5 + 6,2 + 5,0,0.0
+double,hover,RF,5 + 6,2 + 6,0,0.0
+double,hover,RF,5 + 6,3 + 4,0,0.0
+double,hover,RF,5 + 6,3 + 5,0,0.0
+double,hover,RF,5 + 6,3 + 6,0,0.0
+double,hover,RF,5 + 6,4 + 5,0,0.0
+double,hover,RF,5 + 6,4 + 6,0,0.0
+double,hover,RF,5 + 6,5 + 6,0,0.0
+double,hover,RF,5 + 6,3+,0,0.0
+double,figure8,LR,1 + 2,Healthy,26,5.41666666666663
+double,figure8,LR,1 + 2,Single,434,90.41666666666673
+double,figure8,LR,1 + 2,1 + 2,0,0.0
+double,figure8,LR,1 + 2,1 + 3,2,0.41666666666666363
+double,figure8,LR,1 + 2,1 + 4,0,0.0
+double,figure8,LR,1 + 2,1 + 5,0,0.0
+double,figure8,LR,1 + 2,1 + 6,4,0.8333333333333273
+double,figure8,LR,1 + 2,2 + 3,1,0.20833333333333182
+double,figure8,LR,1 + 2,2 + 4,0,0.0
+double,figure8,LR,1 + 2,2 + 5,4,0.8333333333333273
+double,figure8,LR,1 + 2,2 + 6,2,0.41666666666666363
+double,figure8,LR,1 + 2,3 + 4,0,0.0
+double,figure8,LR,1 + 2,3 + 5,2,0.41666666666666363
+double,figure8,LR,1 + 2,3 + 6,0,0.0
+double,figure8,LR,1 + 2,4 + 5,0,0.0
+double,figure8,LR,1 + 2,4 + 6,0,0.0
+double,figure8,LR,1 + 2,5 + 6,0,0.0
+double,figure8,LR,1 + 2,3+,5,1.0416666666666592
+double,figure8,LR,1 + 3,Healthy,12,2.499999999999989
+double,figure8,LR,1 + 3,Single,99,20.624999999999872
+double,figure8,LR,1 + 3,1 + 2,0,0.0
+double,figure8,LR,1 + 3,1 + 3,349,72.7083333333335
+double,figure8,LR,1 + 3,1 + 4,0,0.0
+double,figure8,LR,1 + 3,1 + 5,0,0.0
+double,figure8,LR,1 + 3,1 + 6,0,0.0
+double,figure8,LR,1 + 3,2 + 3,0,0.0
+double,figure8,LR,1 + 3,2 + 4,0,0.0
+double,figure8,LR,1 + 3,2 + 5,0,0.0
+double,figure8,LR,1 + 3,2 + 6,0,0.0
+double,figure8,LR,1 + 3,3 + 4,0,0.0
+double,figure8,LR,1 + 3,3 + 5,1,0.20833333333333245
+double,figure8,LR,1 + 3,3 + 6,0,0.0
+double,figure8,LR,1 + 3,4 + 5,0,0.0
+double,figure8,LR,1 + 3,4 + 6,0,0.0
+double,figure8,LR,1 + 3,5 + 6,0,0.0
+double,figure8,LR,1 + 3,3+,19,3.958333333333318
+double,figure8,LR,1 + 4,Healthy,37,7.70833333333332
+double,figure8,LR,1 + 4,Single,143,29.791666666666522
+double,figure8,LR,1 + 4,1 + 2,5,1.041666666666664
+double,figure8,LR,1 + 4,1 + 3,0,0.0
+double,figure8,LR,1 + 4,1 + 4,293,61.04166666666683
+double,figure8,LR,1 + 4,1 + 5,0,0.0
+double,figure8,LR,1 + 4,1 + 6,0,0.0
+double,figure8,LR,1 + 4,2 + 3,0,0.0
+double,figure8,LR,1 + 4,2 + 4,0,0.0
+double,figure8,LR,1 + 4,2 + 5,0,0.0
+double,figure8,LR,1 + 4,2 + 6,0,0.0
+double,figure8,LR,1 + 4,3 + 4,0,0.0
+double,figure8,LR,1 + 4,3 + 5,0,0.0
+double,figure8,LR,1 + 4,3 + 6,0,0.0
+double,figure8,LR,1 + 4,4 + 5,0,0.0
+double,figure8,LR,1 + 4,4 + 6,0,0.0
+double,figure8,LR,1 + 4,5 + 6,0,0.0
+double,figure8,LR,1 + 4,3+,2,0.4166666666666657
+double,figure8,LR,1 + 5,Healthy,74,15.416666666666599
+double,figure8,LR,1 + 5,Single,89,18.541666666666575
+double,figure8,LR,1 + 5,1 + 2,0,0.0
+double,figure8,LR,1 + 5,1 + 3,0,0.0
+double,figure8,LR,1 + 5,1 + 4,0,0.0
+double,figure8,LR,1 + 5,1 + 5,313,65.20833333333348
+double,figure8,LR,1 + 5,1 + 6,0,0.0
+double,figure8,LR,1 + 5,2 + 3,0,0.0
+double,figure8,LR,1 + 5,2 + 4,0,0.0
+double,figure8,LR,1 + 5,2 + 5,0,0.0
+double,figure8,LR,1 + 5,2 + 6,4,0.8333333333333307
+double,figure8,LR,1 + 5,3 + 4,0,0.0
+double,figure8,LR,1 + 5,3 + 5,0,0.0
+double,figure8,LR,1 + 5,3 + 6,0,0.0
+double,figure8,LR,1 + 5,4 + 5,0,0.0
+double,figure8,LR,1 + 5,4 + 6,0,0.0
+double,figure8,LR,1 + 5,5 + 6,0,0.0
+double,figure8,LR,1 + 5,3+,0,0.0
+double,figure8,LR,1 + 6,Healthy,1,0.20833333333333304
+double,figure8,LR,1 + 6,Single,148,30.833333333333208
+double,figure8,LR,1 + 6,1 + 2,0,0.0
+double,figure8,LR,1 + 6,1 + 3,36,7.499999999999991
+double,figure8,LR,1 + 6,1 + 4,1,0.20833333333333304
+double,figure8,LR,1 + 6,1 + 5,0,0.0
+double,figure8,LR,1 + 6,1 + 6,269,56.04166666666681
+double,figure8,LR,1 + 6,2 + 3,0,0.0
+double,figure8,LR,1 + 6,2 + 4,0,0.0
+double,figure8,LR,1 + 6,2 + 5,0,0.0
+double,figure8,LR,1 + 6,2 + 6,0,0.0
+double,figure8,LR,1 + 6,3 + 4,0,0.0
+double,figure8,LR,1 + 6,3 + 5,0,0.0
+double,figure8,LR,1 + 6,3 + 6,0,0.0
+double,figure8,LR,1 + 6,4 + 5,0,0.0
+double,figure8,LR,1 + 6,4 + 6,0,0.0
+double,figure8,LR,1 + 6,5 + 6,0,0.0
+double,figure8,LR,1 + 6,3+,25,5.208333333333327
+double,figure8,LR,2 + 3,Healthy,106,22.083333333333318
+double,figure8,LR,2 + 3,Single,185,38.5416666666667
+double,figure8,LR,2 + 3,1 + 2,0,0.0
+double,figure8,LR,2 + 3,1 + 3,0,0.0
+double,figure8,LR,2 + 3,1 + 4,0,0.0
+double,figure8,LR,2 + 3,1 + 5,0,0.0
+double,figure8,LR,2 + 3,1 + 6,0,0.0
+double,figure8,LR,2 + 3,2 + 3,143,29.791666666666632
+double,figure8,LR,2 + 3,2 + 4,0,0.0
+double,figure8,LR,2 + 3,2 + 5,0,0.0
+double,figure8,LR,2 + 3,2 + 6,37,7.708333333333347
+double,figure8,LR,2 + 3,3 + 4,0,0.0
+double,figure8,LR,2 + 3,3 + 5,1,0.20833333333333365
+double,figure8,LR,2 + 3,3 + 6,0,0.0
+double,figure8,LR,2 + 3,4 + 5,0,0.0
+double,figure8,LR,2 + 3,4 + 6,0,0.0
+double,figure8,LR,2 + 3,5 + 6,0,0.0
+double,figure8,LR,2 + 3,3+,8,1.6666666666666687
+double,figure8,LR,2 + 4,Healthy,42,8.749999999999996
+double,figure8,LR,2 + 4,Single,235,48.958333333333435
+double,figure8,LR,2 + 4,1 + 2,0,0.0
+double,figure8,LR,2 + 4,1 + 3,0,0.0
+double,figure8,LR,2 + 4,1 + 4,0,0.0
+double,figure8,LR,2 + 4,1 + 5,0,0.0
+double,figure8,LR,2 + 4,1 + 6,0,0.0
+double,figure8,LR,2 + 4,2 + 3,0,0.0
+double,figure8,LR,2 + 4,2 + 4,158,32.91666666666656
+double,figure8,LR,2 + 4,2 + 5,24,4.999999999999999
+double,figure8,LR,2 + 4,2 + 6,5,1.041666666666666
+double,figure8,LR,2 + 4,3 + 4,0,0.0
+double,figure8,LR,2 + 4,3 + 5,0,0.0
+double,figure8,LR,2 + 4,3 + 6,0,0.0
+double,figure8,LR,2 + 4,4 + 5,0,0.0
+double,figure8,LR,2 + 4,4 + 6,0,0.0
+double,figure8,LR,2 + 4,5 + 6,0,0.0
+double,figure8,LR,2 + 4,3+,16,3.3333333333333317
+double,figure8,LR,2 + 5,Healthy,36,7.499999999999997
+double,figure8,LR,2 + 5,Single,210,43.75000000000002
+double,figure8,LR,2 + 5,1 + 2,0,0.0
+double,figure8,LR,2 + 5,1 + 3,0,0.0
+double,figure8,LR,2 + 5,1 + 4,0,0.0
+double,figure8,LR,2 + 5,1 + 5,0,0.0
+double,figure8,LR,2 + 5,1 + 6,0,0.0
+double,figure8,LR,2 + 5,2 + 3,0,0.0
+double,figure8,LR,2 + 5,2 + 4,0,0.0
+double,figure8,LR,2 + 5,2 + 5,201,41.87499999999999
+double,figure8,LR,2 + 5,2 + 6,0,0.0
+double,figure8,LR,2 + 5,3 + 4,0,0.0
+double,figure8,LR,2 + 5,3 + 5,14,2.9166666666666643
+double,figure8,LR,2 + 5,3 + 6,0,0.0
+double,figure8,LR,2 + 5,4 + 5,0,0.0
+double,figure8,LR,2 + 5,4 + 6,0,0.0
+double,figure8,LR,2 + 5,5 + 6,0,0.0
+double,figure8,LR,2 + 5,3+,19,3.9583333333333313
+double,figure8,LR,2 + 6,Healthy,96,19.999999999999964
+double,figure8,LR,2 + 6,Single,157,32.70833333333326
+double,figure8,LR,2 + 6,1 + 2,0,0.0
+double,figure8,LR,2 + 6,1 + 3,0,0.0
+double,figure8,LR,2 + 6,1 + 4,0,0.0
+double,figure8,LR,2 + 6,1 + 5,0,0.0
+double,figure8,LR,2 + 6,1 + 6,0,0.0
+double,figure8,LR,2 + 6,2 + 3,0,0.0
+double,figure8,LR,2 + 6,2 + 4,0,0.0
+double,figure8,LR,2 + 6,2 + 5,0,0.0
+double,figure8,LR,2 + 6,2 + 6,227,47.291666666666785
+double,figure8,LR,2 + 6,3 + 4,0,0.0
+double,figure8,LR,2 + 6,3 + 5,0,0.0
+double,figure8,LR,2 + 6,3 + 6,0,0.0
+double,figure8,LR,2 + 6,4 + 5,0,0.0
+double,figure8,LR,2 + 6,4 + 6,0,0.0
+double,figure8,LR,2 + 6,5 + 6,0,0.0
+double,figure8,LR,2 + 6,3+,0,0.0
+double,figure8,LR,3 + 4,Healthy,40,8.333333333333279
+double,figure8,LR,3 + 4,Single,426,88.75000000000009
+double,figure8,LR,3 + 4,1 + 2,0,0.0
+double,figure8,LR,3 + 4,1 + 3,0,0.0
+double,figure8,LR,3 + 4,1 + 4,0,0.0
+double,figure8,LR,3 + 4,1 + 5,0,0.0
+double,figure8,LR,3 + 4,1 + 6,0,0.0
+double,figure8,LR,3 + 4,2 + 3,0,0.0
+double,figure8,LR,3 + 4,2 + 4,0,0.0
+double,figure8,LR,3 + 4,2 + 5,1,0.2083333333333319
+double,figure8,LR,3 + 4,2 + 6,3,0.6249999999999958
+double,figure8,LR,3 + 4,3 + 4,0,0.0
+double,figure8,LR,3 + 4,3 + 5,1,0.2083333333333319
+double,figure8,LR,3 + 4,3 + 6,2,0.4166666666666638
+double,figure8,LR,3 + 4,4 + 5,0,0.0
+double,figure8,LR,3 + 4,4 + 6,0,0.0
+double,figure8,LR,3 + 4,5 + 6,0,0.0
+double,figure8,LR,3 + 4,3+,7,1.458333333333323
+double,figure8,LR,3 + 5,Healthy,66,13.74999999999997
+double,figure8,LR,3 + 5,Single,144,29.999999999999893
+double,figure8,LR,3 + 5,1 + 2,0,0.0
+double,figure8,LR,3 + 5,1 + 3,0,0.0
+double,figure8,LR,3 + 5,1 + 4,0,0.0
+double,figure8,LR,3 + 5,1 + 5,9,1.8749999999999978
+double,figure8,LR,3 + 5,1 + 6,0,0.0
+double,figure8,LR,3 + 5,2 + 3,0,0.0
+double,figure8,LR,3 + 5,2 + 4,0,0.0
+double,figure8,LR,3 + 5,2 + 5,0,0.0
+double,figure8,LR,3 + 5,2 + 6,0,0.0
+double,figure8,LR,3 + 5,3 + 4,0,0.0
+double,figure8,LR,3 + 5,3 + 5,257,53.541666666666806
+double,figure8,LR,3 + 5,3 + 6,0,0.0
+double,figure8,LR,3 + 5,4 + 5,0,0.0
+double,figure8,LR,3 + 5,4 + 6,0,0.0
+double,figure8,LR,3 + 5,5 + 6,1,0.20833333333333312
+double,figure8,LR,3 + 5,3+,3,0.6249999999999994
+double,figure8,LR,3 + 6,Healthy,4,0.8333333333333314
+double,figure8,LR,3 + 6,Single,263,54.79166666666675
+double,figure8,LR,3 + 6,1 + 2,0,0.0
+double,figure8,LR,3 + 6,1 + 3,0,0.0
+double,figure8,LR,3 + 6,1 + 4,0,0.0
+double,figure8,LR,3 + 6,1 + 5,0,0.0
+double,figure8,LR,3 + 6,1 + 6,0,0.0
+double,figure8,LR,3 + 6,2 + 3,0,0.0
+double,figure8,LR,3 + 6,2 + 4,0,0.0
+double,figure8,LR,3 + 6,2 + 5,0,0.0
+double,figure8,LR,3 + 6,2 + 6,8,1.6666666666666625
+double,figure8,LR,3 + 6,3 + 4,0,0.0
+double,figure8,LR,3 + 6,3 + 5,0,0.0
+double,figure8,LR,3 + 6,3 + 6,193,40.20833333333324
+double,figure8,LR,3 + 6,4 + 5,0,0.0
+double,figure8,LR,3 + 6,4 + 6,0,0.0
+double,figure8,LR,3 + 6,5 + 6,0,0.0
+double,figure8,LR,3 + 6,3+,12,2.499999999999994
+double,figure8,LR,4 + 5,Healthy,3,0.6249999999999991
+double,figure8,LR,4 + 5,Single,160,33.3333333333332
+double,figure8,LR,4 + 5,1 + 2,0,0.0
+double,figure8,LR,4 + 5,1 + 3,0,0.0
+double,figure8,LR,4 + 5,1 + 4,0,0.0
+double,figure8,LR,4 + 5,1 + 5,1,0.20833333333333304
+double,figure8,LR,4 + 5,1 + 6,0,0.0
+double,figure8,LR,4 + 5,2 + 3,0,0.0
+double,figure8,LR,4 + 5,2 + 4,0,0.0
+double,figure8,LR,4 + 5,2 + 5,25,5.208333333333328
+double,figure8,LR,4 + 5,2 + 6,0,0.0
+double,figure8,LR,4 + 5,3 + 4,0,0.0
+double,figure8,LR,4 + 5,3 + 5,0,0.0
+double,figure8,LR,4 + 5,3 + 6,0,0.0
+double,figure8,LR,4 + 5,4 + 5,268,55.83333333333348
+double,figure8,LR,4 + 5,4 + 6,0,0.0
+double,figure8,LR,4 + 5,5 + 6,0,0.0
+double,figure8,LR,4 + 5,3+,23,4.791666666666661
+double,figure8,LR,4 + 6,Healthy,70,14.583333333333307
+double,figure8,LR,4 + 6,Single,171,35.62499999999992
+double,figure8,LR,4 + 6,1 + 2,0,0.0
+double,figure8,LR,4 + 6,1 + 3,0,0.0
+double,figure8,LR,4 + 6,1 + 4,2,0.4166666666666664
+double,figure8,LR,4 + 6,1 + 5,0,0.0
+double,figure8,LR,4 + 6,1 + 6,0,0.0
+double,figure8,LR,4 + 6,2 + 3,0,0.0
+double,figure8,LR,4 + 6,2 + 4,0,0.0
+double,figure8,LR,4 + 6,2 + 5,0,0.0
+double,figure8,LR,4 + 6,2 + 6,0,0.0
+double,figure8,LR,4 + 6,3 + 4,0,0.0
+double,figure8,LR,4 + 6,3 + 5,0,0.0
+double,figure8,LR,4 + 6,3 + 6,0,0.0
+double,figure8,LR,4 + 6,4 + 5,0,0.0
+double,figure8,LR,4 + 6,4 + 6,237,49.37500000000011
+double,figure8,LR,4 + 6,5 + 6,0,0.0
+double,figure8,LR,4 + 6,3+,0,0.0
+double,figure8,LR,5 + 6,Healthy,25,5.208333333333296
+double,figure8,LR,5 + 6,Single,445,92.70833333333337
+double,figure8,LR,5 + 6,1 + 2,0,0.0
+double,figure8,LR,5 + 6,1 + 3,0,0.0
+double,figure8,LR,5 + 6,1 + 4,1,0.20833333333333173
+double,figure8,LR,5 + 6,1 + 5,1,0.20833333333333173
+double,figure8,LR,5 + 6,1 + 6,0,0.0
+double,figure8,LR,5 + 6,2 + 3,0,0.0
+double,figure8,LR,5 + 6,2 + 4,0,0.0
+double,figure8,LR,5 + 6,2 + 5,2,0.41666666666666347
+double,figure8,LR,5 + 6,2 + 6,0,0.0
+double,figure8,LR,5 + 6,3 + 4,0,0.0
+double,figure8,LR,5 + 6,3 + 5,0,0.0
+double,figure8,LR,5 + 6,3 + 6,0,0.0
+double,figure8,LR,5 + 6,4 + 5,0,0.0
+double,figure8,LR,5 + 6,4 + 6,0,0.0
+double,figure8,LR,5 + 6,5 + 6,0,0.0
+double,figure8,LR,5 + 6,3+,6,1.2499999999999905
+double,figure8,RBF_SVM,1 + 2,Healthy,127,26.45833333333316
+double,figure8,RBF_SVM,1 + 2,Single,351,73.12500000000017
+double,figure8,RBF_SVM,1 + 2,1 + 2,2,0.4166666666666649
+double,figure8,RBF_SVM,1 + 2,1 + 3,0,0.0
+double,figure8,RBF_SVM,1 + 2,1 + 4,0,0.0
+double,figure8,RBF_SVM,1 + 2,1 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 2,1 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 2,2 + 3,0,0.0
+double,figure8,RBF_SVM,1 + 2,2 + 4,0,0.0
+double,figure8,RBF_SVM,1 + 2,2 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 2,2 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 2,3 + 4,0,0.0
+double,figure8,RBF_SVM,1 + 2,3 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 2,3 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 2,4 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 2,4 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 2,5 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 2,3+,0,0.0
+double,figure8,RBF_SVM,1 + 3,Healthy,478,99.58333333333333
+double,figure8,RBF_SVM,1 + 3,Single,0,0.0
+double,figure8,RBF_SVM,1 + 3,1 + 2,0,0.0
+double,figure8,RBF_SVM,1 + 3,1 + 3,1,0.20833333333333154
+double,figure8,RBF_SVM,1 + 3,1 + 4,0,0.0
+double,figure8,RBF_SVM,1 + 3,1 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 3,1 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 3,2 + 3,0,0.0
+double,figure8,RBF_SVM,1 + 3,2 + 4,0,0.0
+double,figure8,RBF_SVM,1 + 3,2 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 3,2 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 3,3 + 4,0,0.0
+double,figure8,RBF_SVM,1 + 3,3 + 5,1,0.20833333333333154
+double,figure8,RBF_SVM,1 + 3,3 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 3,4 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 3,4 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 3,5 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 3,3+,0,0.0
+double,figure8,RBF_SVM,1 + 4,Healthy,479,99.79166666666667
+double,figure8,RBF_SVM,1 + 4,Single,1,0.20833333333333154
+double,figure8,RBF_SVM,1 + 4,1 + 2,0,0.0
+double,figure8,RBF_SVM,1 + 4,1 + 3,0,0.0
+double,figure8,RBF_SVM,1 + 4,1 + 4,0,0.0
+double,figure8,RBF_SVM,1 + 4,1 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 4,1 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 4,2 + 3,0,0.0
+double,figure8,RBF_SVM,1 + 4,2 + 4,0,0.0
+double,figure8,RBF_SVM,1 + 4,2 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 4,2 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 4,3 + 4,0,0.0
+double,figure8,RBF_SVM,1 + 4,3 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 4,3 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 4,4 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 4,4 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 4,5 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 4,3+,0,0.0
+double,figure8,RBF_SVM,1 + 5,Healthy,477,99.37500000000001
+double,figure8,RBF_SVM,1 + 5,Single,3,0.6249999999999948
+double,figure8,RBF_SVM,1 + 5,1 + 2,0,0.0
+double,figure8,RBF_SVM,1 + 5,1 + 3,0,0.0
+double,figure8,RBF_SVM,1 + 5,1 + 4,0,0.0
+double,figure8,RBF_SVM,1 + 5,1 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 5,1 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 5,2 + 3,0,0.0
+double,figure8,RBF_SVM,1 + 5,2 + 4,0,0.0
+double,figure8,RBF_SVM,1 + 5,2 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 5,2 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 5,3 + 4,0,0.0
+double,figure8,RBF_SVM,1 + 5,3 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 5,3 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 5,4 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 5,4 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 5,5 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 5,3+,0,0.0
+double,figure8,RBF_SVM,1 + 6,Healthy,479,99.79166666666667
+double,figure8,RBF_SVM,1 + 6,Single,1,0.20833333333333154
+double,figure8,RBF_SVM,1 + 6,1 + 2,0,0.0
+double,figure8,RBF_SVM,1 + 6,1 + 3,0,0.0
+double,figure8,RBF_SVM,1 + 6,1 + 4,0,0.0
+double,figure8,RBF_SVM,1 + 6,1 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 6,1 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 6,2 + 3,0,0.0
+double,figure8,RBF_SVM,1 + 6,2 + 4,0,0.0
+double,figure8,RBF_SVM,1 + 6,2 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 6,2 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 6,3 + 4,0,0.0
+double,figure8,RBF_SVM,1 + 6,3 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 6,3 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 6,4 + 5,0,0.0
+double,figure8,RBF_SVM,1 + 6,4 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 6,5 + 6,0,0.0
+double,figure8,RBF_SVM,1 + 6,3+,0,0.0
+double,figure8,RBF_SVM,2 + 3,Healthy,478,99.58333333333333
+double,figure8,RBF_SVM,2 + 3,Single,1,0.20833333333333154
+double,figure8,RBF_SVM,2 + 3,1 + 2,0,0.0
+double,figure8,RBF_SVM,2 + 3,1 + 3,0,0.0
+double,figure8,RBF_SVM,2 + 3,1 + 4,0,0.0
+double,figure8,RBF_SVM,2 + 3,1 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 3,1 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 3,2 + 3,1,0.20833333333333154
+double,figure8,RBF_SVM,2 + 3,2 + 4,0,0.0
+double,figure8,RBF_SVM,2 + 3,2 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 3,2 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 3,3 + 4,0,0.0
+double,figure8,RBF_SVM,2 + 3,3 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 3,3 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 3,4 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 3,4 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 3,5 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 3,3+,0,0.0
+double,figure8,RBF_SVM,2 + 4,Healthy,479,99.79166666666667
+double,figure8,RBF_SVM,2 + 4,Single,0,0.0
+double,figure8,RBF_SVM,2 + 4,1 + 2,0,0.0
+double,figure8,RBF_SVM,2 + 4,1 + 3,0,0.0
+double,figure8,RBF_SVM,2 + 4,1 + 4,0,0.0
+double,figure8,RBF_SVM,2 + 4,1 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 4,1 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 4,2 + 3,0,0.0
+double,figure8,RBF_SVM,2 + 4,2 + 4,0,0.0
+double,figure8,RBF_SVM,2 + 4,2 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 4,2 + 6,1,0.20833333333333154
+double,figure8,RBF_SVM,2 + 4,3 + 4,0,0.0
+double,figure8,RBF_SVM,2 + 4,3 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 4,3 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 4,4 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 4,4 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 4,5 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 4,3+,0,0.0
+double,figure8,RBF_SVM,2 + 5,Healthy,479,99.79166666666667
+double,figure8,RBF_SVM,2 + 5,Single,0,0.0
+double,figure8,RBF_SVM,2 + 5,1 + 2,0,0.0
+double,figure8,RBF_SVM,2 + 5,1 + 3,0,0.0
+double,figure8,RBF_SVM,2 + 5,1 + 4,0,0.0
+double,figure8,RBF_SVM,2 + 5,1 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 5,1 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 5,2 + 3,1,0.20833333333333154
+double,figure8,RBF_SVM,2 + 5,2 + 4,0,0.0
+double,figure8,RBF_SVM,2 + 5,2 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 5,2 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 5,3 + 4,0,0.0
+double,figure8,RBF_SVM,2 + 5,3 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 5,3 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 5,4 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 5,4 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 5,5 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 5,3+,0,0.0
+double,figure8,RBF_SVM,2 + 6,Healthy,480,100.0
+double,figure8,RBF_SVM,2 + 6,Single,0,0.0
+double,figure8,RBF_SVM,2 + 6,1 + 2,0,0.0
+double,figure8,RBF_SVM,2 + 6,1 + 3,0,0.0
+double,figure8,RBF_SVM,2 + 6,1 + 4,0,0.0
+double,figure8,RBF_SVM,2 + 6,1 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 6,1 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 6,2 + 3,0,0.0
+double,figure8,RBF_SVM,2 + 6,2 + 4,0,0.0
+double,figure8,RBF_SVM,2 + 6,2 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 6,2 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 6,3 + 4,0,0.0
+double,figure8,RBF_SVM,2 + 6,3 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 6,3 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 6,4 + 5,0,0.0
+double,figure8,RBF_SVM,2 + 6,4 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 6,5 + 6,0,0.0
+double,figure8,RBF_SVM,2 + 6,3+,0,0.0
+double,figure8,RBF_SVM,3 + 4,Healthy,161,33.54166666666649
+double,figure8,RBF_SVM,3 + 4,Single,315,65.62500000000018
+double,figure8,RBF_SVM,3 + 4,1 + 2,0,0.0
+double,figure8,RBF_SVM,3 + 4,1 + 3,0,0.0
+double,figure8,RBF_SVM,3 + 4,1 + 4,0,0.0
+double,figure8,RBF_SVM,3 + 4,1 + 5,0,0.0
+double,figure8,RBF_SVM,3 + 4,1 + 6,0,0.0
+double,figure8,RBF_SVM,3 + 4,2 + 3,0,0.0
+double,figure8,RBF_SVM,3 + 4,2 + 4,0,0.0
+double,figure8,RBF_SVM,3 + 4,2 + 5,0,0.0
+double,figure8,RBF_SVM,3 + 4,2 + 6,3,0.6249999999999983
+double,figure8,RBF_SVM,3 + 4,3 + 4,0,0.0
+double,figure8,RBF_SVM,3 + 4,3 + 5,0,0.0
+double,figure8,RBF_SVM,3 + 4,3 + 6,0,0.0
+double,figure8,RBF_SVM,3 + 4,4 + 5,0,0.0
+double,figure8,RBF_SVM,3 + 4,4 + 6,0,0.0
+double,figure8,RBF_SVM,3 + 4,5 + 6,0,0.0
+double,figure8,RBF_SVM,3 + 4,3+,1,0.20833333333333276
+double,figure8,RBF_SVM,3 + 5,Healthy,479,99.79166666666667
+double,figure8,RBF_SVM,3 + 5,Single,1,0.20833333333333154
+double,figure8,RBF_SVM,3 + 5,1 + 2,0,0.0
+double,figure8,RBF_SVM,3 + 5,1 + 3,0,0.0
+double,figure8,RBF_SVM,3 + 5,1 + 4,0,0.0
+double,figure8,RBF_SVM,3 + 5,1 + 5,0,0.0
+double,figure8,RBF_SVM,3 + 5,1 + 6,0,0.0
+double,figure8,RBF_SVM,3 + 5,2 + 3,0,0.0
+double,figure8,RBF_SVM,3 + 5,2 + 4,0,0.0
+double,figure8,RBF_SVM,3 + 5,2 + 5,0,0.0
+double,figure8,RBF_SVM,3 + 5,2 + 6,0,0.0
+double,figure8,RBF_SVM,3 + 5,3 + 4,0,0.0
+double,figure8,RBF_SVM,3 + 5,3 + 5,0,0.0
+double,figure8,RBF_SVM,3 + 5,3 + 6,0,0.0
+double,figure8,RBF_SVM,3 + 5,4 + 5,0,0.0
+double,figure8,RBF_SVM,3 + 5,4 + 6,0,0.0
+double,figure8,RBF_SVM,3 + 5,5 + 6,0,0.0
+double,figure8,RBF_SVM,3 + 5,3+,0,0.0
+double,figure8,RBF_SVM,3 + 6,Healthy,478,99.58333333333333
+double,figure8,RBF_SVM,3 + 6,Single,1,0.20833333333333154
+double,figure8,RBF_SVM,3 + 6,1 + 2,0,0.0
+double,figure8,RBF_SVM,3 + 6,1 + 3,0,0.0
+double,figure8,RBF_SVM,3 + 6,1 + 4,0,0.0
+double,figure8,RBF_SVM,3 + 6,1 + 5,0,0.0
+double,figure8,RBF_SVM,3 + 6,1 + 6,0,0.0
+double,figure8,RBF_SVM,3 + 6,2 + 3,0,0.0
+double,figure8,RBF_SVM,3 + 6,2 + 4,0,0.0
+double,figure8,RBF_SVM,3 + 6,2 + 5,0,0.0
+double,figure8,RBF_SVM,3 + 6,2 + 6,0,0.0
+double,figure8,RBF_SVM,3 + 6,3 + 4,0,0.0
+double,figure8,RBF_SVM,3 + 6,3 + 5,0,0.0
+double,figure8,RBF_SVM,3 + 6,3 + 6,1,0.20833333333333154
+double,figure8,RBF_SVM,3 + 6,4 + 5,0,0.0
+double,figure8,RBF_SVM,3 + 6,4 + 6,0,0.0
+double,figure8,RBF_SVM,3 + 6,5 + 6,0,0.0
+double,figure8,RBF_SVM,3 + 6,3+,0,0.0
+double,figure8,RBF_SVM,4 + 5,Healthy,479,99.79166666666667
+double,figure8,RBF_SVM,4 + 5,Single,1,0.20833333333333154
+double,figure8,RBF_SVM,4 + 5,1 + 2,0,0.0
+double,figure8,RBF_SVM,4 + 5,1 + 3,0,0.0
+double,figure8,RBF_SVM,4 + 5,1 + 4,0,0.0
+double,figure8,RBF_SVM,4 + 5,1 + 5,0,0.0
+double,figure8,RBF_SVM,4 + 5,1 + 6,0,0.0
+double,figure8,RBF_SVM,4 + 5,2 + 3,0,0.0
+double,figure8,RBF_SVM,4 + 5,2 + 4,0,0.0
+double,figure8,RBF_SVM,4 + 5,2 + 5,0,0.0
+double,figure8,RBF_SVM,4 + 5,2 + 6,0,0.0
+double,figure8,RBF_SVM,4 + 5,3 + 4,0,0.0
+double,figure8,RBF_SVM,4 + 5,3 + 5,0,0.0
+double,figure8,RBF_SVM,4 + 5,3 + 6,0,0.0
+double,figure8,RBF_SVM,4 + 5,4 + 5,0,0.0
+double,figure8,RBF_SVM,4 + 5,4 + 6,0,0.0
+double,figure8,RBF_SVM,4 + 5,5 + 6,0,0.0
+double,figure8,RBF_SVM,4 + 5,3+,0,0.0
+double,figure8,RBF_SVM,4 + 6,Healthy,480,100.0
+double,figure8,RBF_SVM,4 + 6,Single,0,0.0
+double,figure8,RBF_SVM,4 + 6,1 + 2,0,0.0
+double,figure8,RBF_SVM,4 + 6,1 + 3,0,0.0
+double,figure8,RBF_SVM,4 + 6,1 + 4,0,0.0
+double,figure8,RBF_SVM,4 + 6,1 + 5,0,0.0
+double,figure8,RBF_SVM,4 + 6,1 + 6,0,0.0
+double,figure8,RBF_SVM,4 + 6,2 + 3,0,0.0
+double,figure8,RBF_SVM,4 + 6,2 + 4,0,0.0
+double,figure8,RBF_SVM,4 + 6,2 + 5,0,0.0
+double,figure8,RBF_SVM,4 + 6,2 + 6,0,0.0
+double,figure8,RBF_SVM,4 + 6,3 + 4,0,0.0
+double,figure8,RBF_SVM,4 + 6,3 + 5,0,0.0
+double,figure8,RBF_SVM,4 + 6,3 + 6,0,0.0
+double,figure8,RBF_SVM,4 + 6,4 + 5,0,0.0
+double,figure8,RBF_SVM,4 + 6,4 + 6,0,0.0
+double,figure8,RBF_SVM,4 + 6,5 + 6,0,0.0
+double,figure8,RBF_SVM,4 + 6,3+,0,0.0
+double,figure8,RBF_SVM,5 + 6,Healthy,108,22.499999999999847
+double,figure8,RBF_SVM,5 + 6,Single,367,76.4583333333335
+double,figure8,RBF_SVM,5 + 6,1 + 2,0,0.0
+double,figure8,RBF_SVM,5 + 6,1 + 3,0,0.0
+double,figure8,RBF_SVM,5 + 6,1 + 4,0,0.0
+double,figure8,RBF_SVM,5 + 6,1 + 5,0,0.0
+double,figure8,RBF_SVM,5 + 6,1 + 6,0,0.0
+double,figure8,RBF_SVM,5 + 6,2 + 3,4,0.8333333333333295
+double,figure8,RBF_SVM,5 + 6,2 + 4,0,0.0
+double,figure8,RBF_SVM,5 + 6,2 + 5,0,0.0
+double,figure8,RBF_SVM,5 + 6,2 + 6,1,0.20833333333333237
+double,figure8,RBF_SVM,5 + 6,3 + 4,0,0.0
+double,figure8,RBF_SVM,5 + 6,3 + 5,0,0.0
+double,figure8,RBF_SVM,5 + 6,3 + 6,0,0.0
+double,figure8,RBF_SVM,5 + 6,4 + 5,0,0.0
+double,figure8,RBF_SVM,5 + 6,4 + 6,0,0.0
+double,figure8,RBF_SVM,5 + 6,5 + 6,0,0.0
+double,figure8,RBF_SVM,5 + 6,3+,0,0.0
+double,figure8,RF,1 + 2,Healthy,51,10.62499999999992
+double,figure8,RF,1 + 2,Single,429,89.37500000000007
+double,figure8,RF,1 + 2,1 + 2,0,0.0
+double,figure8,RF,1 + 2,1 + 3,0,0.0
+double,figure8,RF,1 + 2,1 + 4,0,0.0
+double,figure8,RF,1 + 2,1 + 5,0,0.0
+double,figure8,RF,1 + 2,1 + 6,0,0.0
+double,figure8,RF,1 + 2,2 + 3,0,0.0
+double,figure8,RF,1 + 2,2 + 4,0,0.0
+double,figure8,RF,1 + 2,2 + 5,0,0.0
+double,figure8,RF,1 + 2,2 + 6,0,0.0
+double,figure8,RF,1 + 2,3 + 4,0,0.0
+double,figure8,RF,1 + 2,3 + 5,0,0.0
+double,figure8,RF,1 + 2,3 + 6,0,0.0
+double,figure8,RF,1 + 2,4 + 5,0,0.0
+double,figure8,RF,1 + 2,4 + 6,0,0.0
+double,figure8,RF,1 + 2,5 + 6,0,0.0
+double,figure8,RF,1 + 2,3+,0,0.0
+double,figure8,RF,1 + 3,Healthy,12,2.4999999999999933
+double,figure8,RF,1 + 3,Single,196,40.83333333333324
+double,figure8,RF,1 + 3,1 + 2,0,0.0
+double,figure8,RF,1 + 3,1 + 3,272,56.66666666666676
+double,figure8,RF,1 + 3,1 + 4,0,0.0
+double,figure8,RF,1 + 3,1 + 5,0,0.0
+double,figure8,RF,1 + 3,1 + 6,0,0.0
+double,figure8,RF,1 + 3,2 + 3,0,0.0
+double,figure8,RF,1 + 3,2 + 4,0,0.0
+double,figure8,RF,1 + 3,2 + 5,0,0.0
+double,figure8,RF,1 + 3,2 + 6,0,0.0
+double,figure8,RF,1 + 3,3 + 4,0,0.0
+double,figure8,RF,1 + 3,3 + 5,0,0.0
+double,figure8,RF,1 + 3,3 + 6,0,0.0
+double,figure8,RF,1 + 3,4 + 5,0,0.0
+double,figure8,RF,1 + 3,4 + 6,0,0.0
+double,figure8,RF,1 + 3,5 + 6,0,0.0
+double,figure8,RF,1 + 3,3+,0,0.0
+double,figure8,RF,1 + 4,Healthy,4,0.8333333333333285
+double,figure8,RF,1 + 4,Single,77,16.041666666666547
+double,figure8,RF,1 + 4,1 + 2,0,0.0
+double,figure8,RF,1 + 4,1 + 3,0,0.0
+double,figure8,RF,1 + 4,1 + 4,399,83.12500000000013
+double,figure8,RF,1 + 4,1 + 5,0,0.0
+double,figure8,RF,1 + 4,1 + 6,0,0.0
+double,figure8,RF,1 + 4,2 + 3,0,0.0
+double,figure8,RF,1 + 4,2 + 4,0,0.0
+double,figure8,RF,1 + 4,2 + 5,0,0.0
+double,figure8,RF,1 + 4,2 + 6,0,0.0
+double,figure8,RF,1 + 4,3 + 4,0,0.0
+double,figure8,RF,1 + 4,3 + 5,0,0.0
+double,figure8,RF,1 + 4,3 + 6,0,0.0
+double,figure8,RF,1 + 4,4 + 5,0,0.0
+double,figure8,RF,1 + 4,4 + 6,0,0.0
+double,figure8,RF,1 + 4,5 + 6,0,0.0
+double,figure8,RF,1 + 4,3+,0,0.0
+double,figure8,RF,1 + 5,Healthy,4,0.8333333333333278
+double,figure8,RF,1 + 5,Single,57,11.874999999999911
+double,figure8,RF,1 + 5,1 + 2,0,0.0
+double,figure8,RF,1 + 5,1 + 3,0,0.0
+double,figure8,RF,1 + 5,1 + 4,0,0.0
+double,figure8,RF,1 + 5,1 + 5,419,87.29166666666677
+double,figure8,RF,1 + 5,1 + 6,0,0.0
+double,figure8,RF,1 + 5,2 + 3,0,0.0
+double,figure8,RF,1 + 5,2 + 4,0,0.0
+double,figure8,RF,1 + 5,2 + 5,0,0.0
+double,figure8,RF,1 + 5,2 + 6,0,0.0
+double,figure8,RF,1 + 5,3 + 4,0,0.0
+double,figure8,RF,1 + 5,3 + 5,0,0.0
+double,figure8,RF,1 + 5,3 + 6,0,0.0
+double,figure8,RF,1 + 5,4 + 5,0,0.0
+double,figure8,RF,1 + 5,4 + 6,0,0.0
+double,figure8,RF,1 + 5,5 + 6,0,0.0
+double,figure8,RF,1 + 5,3+,0,0.0
+double,figure8,RF,1 + 6,Healthy,21,4.374999999999989
+double,figure8,RF,1 + 6,Single,154,32.08333333333317
+double,figure8,RF,1 + 6,1 + 2,0,0.0
+double,figure8,RF,1 + 6,1 + 3,0,0.0
+double,figure8,RF,1 + 6,1 + 4,1,0.20833333333333282
+double,figure8,RF,1 + 6,1 + 5,0,0.0
+double,figure8,RF,1 + 6,1 + 6,304,63.3333333333335
+double,figure8,RF,1 + 6,2 + 3,0,0.0
+double,figure8,RF,1 + 6,2 + 4,0,0.0
+double,figure8,RF,1 + 6,2 + 5,0,0.0
+double,figure8,RF,1 + 6,2 + 6,0,0.0
+double,figure8,RF,1 + 6,3 + 4,0,0.0
+double,figure8,RF,1 + 6,3 + 5,0,0.0
+double,figure8,RF,1 + 6,3 + 6,0,0.0
+double,figure8,RF,1 + 6,4 + 5,0,0.0
+double,figure8,RF,1 + 6,4 + 6,0,0.0
+double,figure8,RF,1 + 6,5 + 6,0,0.0
+double,figure8,RF,1 + 6,3+,0,0.0
+double,figure8,RF,2 + 3,Healthy,9,1.8749999999999873
+double,figure8,RF,2 + 3,Single,53,11.041666666666588
+double,figure8,RF,2 + 3,1 + 2,0,0.0
+double,figure8,RF,2 + 3,1 + 3,0,0.0
+double,figure8,RF,2 + 3,1 + 4,0,0.0
+double,figure8,RF,2 + 3,1 + 5,0,0.0
+double,figure8,RF,2 + 3,1 + 6,0,0.0
+double,figure8,RF,2 + 3,2 + 3,417,86.87500000000009
+double,figure8,RF,2 + 3,2 + 4,0,0.0
+double,figure8,RF,2 + 3,2 + 5,0,0.0
+double,figure8,RF,2 + 3,2 + 6,0,0.0
+double,figure8,RF,2 + 3,3 + 4,0,0.0
+double,figure8,RF,2 + 3,3 + 5,0,0.0
+double,figure8,RF,2 + 3,3 + 6,0,0.0
+double,figure8,RF,2 + 3,4 + 5,0,0.0
+double,figure8,RF,2 + 3,4 + 6,0,0.0
+double,figure8,RF,2 + 3,5 + 6,0,0.0
+double,figure8,RF,2 + 3,3+,1,0.20833333333333195
+double,figure8,RF,2 + 4,Healthy,20,4.166666666666657
+double,figure8,RF,2 + 4,Single,173,36.041666666666536
+double,figure8,RF,2 + 4,1 + 2,0,0.0
+double,figure8,RF,2 + 4,1 + 3,0,0.0
+double,figure8,RF,2 + 4,1 + 4,0,0.0
+double,figure8,RF,2 + 4,1 + 5,0,0.0
+double,figure8,RF,2 + 4,1 + 6,0,0.0
+double,figure8,RF,2 + 4,2 + 3,0,0.0
+double,figure8,RF,2 + 4,2 + 4,287,59.791666666666806
+double,figure8,RF,2 + 4,2 + 5,0,0.0
+double,figure8,RF,2 + 4,2 + 6,0,0.0
+double,figure8,RF,2 + 4,3 + 4,0,0.0
+double,figure8,RF,2 + 4,3 + 5,0,0.0
+double,figure8,RF,2 + 4,3 + 6,0,0.0
+double,figure8,RF,2 + 4,4 + 5,0,0.0
+double,figure8,RF,2 + 4,4 + 6,0,0.0
+double,figure8,RF,2 + 4,5 + 6,0,0.0
+double,figure8,RF,2 + 4,3+,0,0.0
+double,figure8,RF,2 + 5,Healthy,33,6.8749999999999885
+double,figure8,RF,2 + 5,Single,156,32.499999999999844
+double,figure8,RF,2 + 5,1 + 2,0,0.0
+double,figure8,RF,2 + 5,1 + 3,0,0.0
+double,figure8,RF,2 + 5,1 + 4,0,0.0
+double,figure8,RF,2 + 5,1 + 5,0,0.0
+double,figure8,RF,2 + 5,1 + 6,0,0.0
+double,figure8,RF,2 + 5,2 + 3,0,0.0
+double,figure8,RF,2 + 5,2 + 4,0,0.0
+double,figure8,RF,2 + 5,2 + 5,291,60.62500000000016
+double,figure8,RF,2 + 5,2 + 6,0,0.0
+double,figure8,RF,2 + 5,3 + 4,0,0.0
+double,figure8,RF,2 + 5,3 + 5,0,0.0
+double,figure8,RF,2 + 5,3 + 6,0,0.0
+double,figure8,RF,2 + 5,4 + 5,0,0.0
+double,figure8,RF,2 + 5,4 + 6,0,0.0
+double,figure8,RF,2 + 5,5 + 6,0,0.0
+double,figure8,RF,2 + 5,3+,0,0.0
+double,figure8,RF,2 + 6,Healthy,4,0.8333333333333282
+double,figure8,RF,2 + 6,Single,67,13.95833333333323
+double,figure8,RF,2 + 6,1 + 2,0,0.0
+double,figure8,RF,2 + 6,1 + 3,0,0.0
+double,figure8,RF,2 + 6,1 + 4,0,0.0
+double,figure8,RF,2 + 6,1 + 5,0,0.0
+double,figure8,RF,2 + 6,1 + 6,0,0.0
+double,figure8,RF,2 + 6,2 + 3,0,0.0
+double,figure8,RF,2 + 6,2 + 4,0,0.0
+double,figure8,RF,2 + 6,2 + 5,0,0.0
+double,figure8,RF,2 + 6,2 + 6,409,85.20833333333344
+double,figure8,RF,2 + 6,3 + 4,0,0.0
+double,figure8,RF,2 + 6,3 + 5,0,0.0
+double,figure8,RF,2 + 6,3 + 6,0,0.0
+double,figure8,RF,2 + 6,4 + 5,0,0.0
+double,figure8,RF,2 + 6,4 + 6,0,0.0
+double,figure8,RF,2 + 6,5 + 6,0,0.0
+double,figure8,RF,2 + 6,3+,0,0.0
+double,figure8,RF,3 + 4,Healthy,59,12.291666666666574
+double,figure8,RF,3 + 4,Single,421,87.70833333333343
+double,figure8,RF,3 + 4,1 + 2,0,0.0
+double,figure8,RF,3 + 4,1 + 3,0,0.0
+double,figure8,RF,3 + 4,1 + 4,0,0.0
+double,figure8,RF,3 + 4,1 + 5,0,0.0
+double,figure8,RF,3 + 4,1 + 6,0,0.0
+double,figure8,RF,3 + 4,2 + 3,0,0.0
+double,figure8,RF,3 + 4,2 + 4,0,0.0
+double,figure8,RF,3 + 4,2 + 5,0,0.0
+double,figure8,RF,3 + 4,2 + 6,0,0.0
+double,figure8,RF,3 + 4,3 + 4,0,0.0
+double,figure8,RF,3 + 4,3 + 5,0,0.0
+double,figure8,RF,3 + 4,3 + 6,0,0.0
+double,figure8,RF,3 + 4,4 + 5,0,0.0
+double,figure8,RF,3 + 4,4 + 6,0,0.0
+double,figure8,RF,3 + 4,5 + 6,0,0.0
+double,figure8,RF,3 + 4,3+,0,0.0
+double,figure8,RF,3 + 5,Healthy,4,0.8333333333333278
+double,figure8,RF,3 + 5,Single,52,10.833333333333254
+double,figure8,RF,3 + 5,1 + 2,0,0.0
+double,figure8,RF,3 + 5,1 + 3,0,0.0
+double,figure8,RF,3 + 5,1 + 4,0,0.0
+double,figure8,RF,3 + 5,1 + 5,0,0.0
+double,figure8,RF,3 + 5,1 + 6,0,0.0
+double,figure8,RF,3 + 5,2 + 3,0,0.0
+double,figure8,RF,3 + 5,2 + 4,0,0.0
+double,figure8,RF,3 + 5,2 + 5,0,0.0
+double,figure8,RF,3 + 5,2 + 6,0,0.0
+double,figure8,RF,3 + 5,3 + 4,0,0.0
+double,figure8,RF,3 + 5,3 + 5,424,88.33333333333341
+double,figure8,RF,3 + 5,3 + 6,0,0.0
+double,figure8,RF,3 + 5,4 + 5,0,0.0
+double,figure8,RF,3 + 5,4 + 6,0,0.0
+double,figure8,RF,3 + 5,5 + 6,0,0.0
+double,figure8,RF,3 + 5,3+,0,0.0
+double,figure8,RF,3 + 6,Healthy,28,5.833333333333323
+double,figure8,RF,3 + 6,Single,213,44.37499999999998
+double,figure8,RF,3 + 6,1 + 2,0,0.0
+double,figure8,RF,3 + 6,1 + 3,0,0.0
+double,figure8,RF,3 + 6,1 + 4,0,0.0
+double,figure8,RF,3 + 6,1 + 5,0,0.0
+double,figure8,RF,3 + 6,1 + 6,0,0.0
+double,figure8,RF,3 + 6,2 + 3,0,0.0
+double,figure8,RF,3 + 6,2 + 4,0,0.0
+double,figure8,RF,3 + 6,2 + 5,0,0.0
+double,figure8,RF,3 + 6,2 + 6,0,0.0
+double,figure8,RF,3 + 6,3 + 4,0,0.0
+double,figure8,RF,3 + 6,3 + 5,0,0.0
+double,figure8,RF,3 + 6,3 + 6,239,49.79166666666671
+double,figure8,RF,3 + 6,4 + 5,0,0.0
+double,figure8,RF,3 + 6,4 + 6,0,0.0
+double,figure8,RF,3 + 6,5 + 6,0,0.0
+double,figure8,RF,3 + 6,3+,0,0.0
+double,figure8,RF,4 + 5,Healthy,11,2.2916666666666603
+double,figure8,RF,4 + 5,Single,177,36.874999999999865
+double,figure8,RF,4 + 5,1 + 2,0,0.0
+double,figure8,RF,4 + 5,1 + 3,0,0.0
+double,figure8,RF,4 + 5,1 + 4,0,0.0
+double,figure8,RF,4 + 5,1 + 5,0,0.0
+double,figure8,RF,4 + 5,1 + 6,0,0.0
+double,figure8,RF,4 + 5,2 + 3,0,0.0
+double,figure8,RF,4 + 5,2 + 4,0,0.0
+double,figure8,RF,4 + 5,2 + 5,0,0.0
+double,figure8,RF,4 + 5,2 + 6,0,0.0
+double,figure8,RF,4 + 5,3 + 4,0,0.0
+double,figure8,RF,4 + 5,3 + 5,0,0.0
+double,figure8,RF,4 + 5,3 + 6,0,0.0
+double,figure8,RF,4 + 5,4 + 5,292,60.83333333333347
+double,figure8,RF,4 + 5,4 + 6,0,0.0
+double,figure8,RF,4 + 5,5 + 6,0,0.0
+double,figure8,RF,4 + 5,3+,0,0.0
+double,figure8,RF,4 + 6,Healthy,0,0.0
+double,figure8,RF,4 + 6,Single,26,5.416666666666626
+double,figure8,RF,4 + 6,1 + 2,0,0.0
+double,figure8,RF,4 + 6,1 + 3,0,0.0
+double,figure8,RF,4 + 6,1 + 4,0,0.0
+double,figure8,RF,4 + 6,1 + 5,0,0.0
+double,figure8,RF,4 + 6,1 + 6,0,0.0
+double,figure8,RF,4 + 6,2 + 3,0,0.0
+double,figure8,RF,4 + 6,2 + 4,0,0.0
+double,figure8,RF,4 + 6,2 + 5,0,0.0
+double,figure8,RF,4 + 6,2 + 6,0,0.0
+double,figure8,RF,4 + 6,3 + 4,0,0.0
+double,figure8,RF,4 + 6,3 + 5,0,0.0
+double,figure8,RF,4 + 6,3 + 6,0,0.0
+double,figure8,RF,4 + 6,4 + 5,0,0.0
+double,figure8,RF,4 + 6,4 + 6,454,94.58333333333337
+double,figure8,RF,4 + 6,5 + 6,0,0.0
+double,figure8,RF,4 + 6,3+,0,0.0
+double,figure8,RF,5 + 6,Healthy,37,7.70833333333328
+double,figure8,RF,5 + 6,Single,443,92.29166666666671
+double,figure8,RF,5 + 6,1 + 2,0,0.0
+double,figure8,RF,5 + 6,1 + 3,0,0.0
+double,figure8,RF,5 + 6,1 + 4,0,0.0
+double,figure8,RF,5 + 6,1 + 5,0,0.0
+double,figure8,RF,5 + 6,1 + 6,0,0.0
+double,figure8,RF,5 + 6,2 + 3,0,0.0
+double,figure8,RF,5 + 6,2 + 4,0,0.0
+double,figure8,RF,5 + 6,2 + 5,0,0.0
+double,figure8,RF,5 + 6,2 + 6,0,0.0
+double,figure8,RF,5 + 6,3 + 4,0,0.0
+double,figure8,RF,5 + 6,3 + 5,0,0.0
+double,figure8,RF,5 + 6,3 + 6,0,0.0
+double,figure8,RF,5 + 6,4 + 5,0,0.0
+double,figure8,RF,5 + 6,4 + 6,0,0.0
+double,figure8,RF,5 + 6,5 + 6,0,0.0
+double,figure8,RF,5 + 6,3+,0,0.0

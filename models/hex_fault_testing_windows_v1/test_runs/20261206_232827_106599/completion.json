@@ -1,0 +1,9 @@
+{
+  "completed": true,
+  "source_trials": 112,
+  "double_trials": 720,
+  "models_unchanged": true,
+  "models_refitted": false,
+  "thresholds_retuned": false,
+  "evaluated_at": "2026-12-06T23:29:14.484144+09:00"
+}

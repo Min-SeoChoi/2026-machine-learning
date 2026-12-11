@@ -1,0 +1,11 @@
+{
+  "evaluate.py": "9984bfc4879929d1c84bb6928f36430842791a768e00bfb52ad2c7cc9064776b",
+  "evaluation_plots.py": "326b04a348c83146aa9e65feedf127133713af870be085cc1a4fc167e30596c9",
+  "training_core.py": "9226604500880a78a7e48b4670df4ddb5e9dff79a193d0c8e322bb0cb7792964",
+  "legacy_test_reference.csv": "c81dc14a516fa6b484989bcc97e2c1833c40dcefdea24fed136be5b5f09cb344",
+  "run_testing.bat": "ce69738cfd75798db7ca41a6d6f1270f1fe55712d5a82bfcda2a2f24a05f8213",
+  "open_test_report.bat": "56e31b9069e05dc92d23a581de9cd5129978549f63837c05392f02e5ec4c3cb1",
+  "README_KO.md": "e00dae9de9f21fbd7de649b869cebf6a798a65ad37e071e4c6ed0e8968996eae",
+  "VERIFICATION.json": "728c69ac9311e95d83daaa48dbe36e692318acacf382820d642dab0954752617",
+  "tests/test_evaluation.py": "589037eb4f00ce9e76ff0308972cfb43910d030ae36d863723ad18ba857188cb"
+}

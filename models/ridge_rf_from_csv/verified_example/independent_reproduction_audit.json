@@ -1,0 +1,39 @@
+{
+  "source": {
+    "common": {
+      "identical": true,
+      "max_absolute_error": 0.0
+    },
+    "motors": {
+      "identical": true,
+      "max_absolute_error": 0.0
+    },
+    "response": {
+      "identical": true,
+      "max_absolute_error": 0.0
+    },
+    "metadata_identical": true
+  },
+  "test": {
+    "common": {
+      "identical": true,
+      "max_absolute_error": 0.0
+    },
+    "motors": {
+      "identical": true,
+      "max_absolute_error": 0.0
+    },
+    "response": {
+      "identical": true,
+      "max_absolute_error": 0.0
+    },
+    "metadata_identical": true
+  },
+  "RF": {
+    "all_20890_predicted_sets_equal": true,
+    "max_probability_error": 4.440892098500626e-16
+  },
+  "Ridge": {
+    "all_20890_predicted_sets_equal": true
+  }
+}

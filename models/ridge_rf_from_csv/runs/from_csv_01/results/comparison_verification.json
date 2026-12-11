@@ -1,0 +1,45 @@
+{
+  "rf_prediction_source": "fresh predict_proba from original saved model",
+  "input_origin": "original CSV/JSON reprocessed in this run",
+  "reused_preprocessed_arrays": false,
+  "raw_trials_verified": 1448,
+  "rf_model_sha256": "aa36398ea6b265502746a98a37a03a3bedd32d89d35741904f742f3e2f8a1c01",
+  "rf_retrained": false,
+  "rf_threshold": 0.5,
+  "rf_flag_reproduction_exact": true,
+  "rf_raw_validation_checks": [
+    {
+      "endpoint_ns": 1257662000000,
+      "max_feature_error": 2.220446049250313e-16
+    },
+    {
+      "endpoint_ns": 1258062000000,
+      "max_feature_error": 4.440892098500626e-16
+    },
+    {
+      "endpoint_ns": 1258562000000,
+      "max_feature_error": 1.7763568394002505e-15
+    },
+    {
+      "endpoint_ns": 1259062000000,
+      "max_feature_error": 1.1102230246251565e-16
+    },
+    {
+      "endpoint_ns": 1259562000000,
+      "max_feature_error": 1.6479873021779667e-16
+    },
+    {
+      "endpoint_ns": 1260062000000,
+      "max_feature_error": 1.5612511283791264e-16
+    }
+  ],
+  "ridge_flags_match_original_run": true,
+  "ridge_model_sha256": "cfcc617d7a6d171e35ffa4360a52cbfe56fab4c10347d933ddc8febbee0b937d",
+  "same_test_endpoints_and_labels": true,
+  "test_used_for_fit_or_selection": false,
+  "sklearn": "1.7.2",
+  "numpy": "2.3.5",
+  "python": "3.12.10",
+  "feature_contracts_differ": true,
+  "new_blind_test": false
+}

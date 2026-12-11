@@ -1,0 +1,4 @@
+﻿model,single_window_repetitions,inference_threads,feature_median_ms,inference_median_ms,inference_p95_ms,feature_plus_inference_median_ms,feature_plus_inference_p95_ms,fraction_over_100ms,excludes
+LR,30,1,0.01125,0.2077,0.29121999999999976,0.2264,0.2950849999999999,0.0,"sensor/ROS transport, CSV loading, quality checks, scheduling; not an end-to-end guarantee"
+RBF_SVM,30,1,0.01125,0.7918499999999999,1.5183549999999995,0.81715,1.1732349999999998,0.0,"sensor/ROS transport, CSV loading, quality checks, scheduling; not an end-to-end guarantee"
+RF,30,1,0.01125,36.12965,38.046185,36.3293,38.18553,0.0,"sensor/ROS transport, CSV loading, quality checks, scheduling; not an end-to-end guarantee"

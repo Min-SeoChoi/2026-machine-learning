@@ -1,0 +1,22 @@
+{
+  "mode": "source",
+  "trials": 616,
+  "windows": 15476,
+  "raw_hashes_verified": true,
+  "origin": "fresh original CSV/JSON in this run",
+  "reused_preprocessed_arrays": false,
+  "endpoints_and_labels_rebuilt_from_raw": true,
+  "physical_parameter_files_used": false,
+  "files": {
+    "data/source.npz": "702d1eed2cc14663b5831098902da611e4ba916965166a9f68a95fe86dd59698",
+    "data/source_metadata.csv.gz": "915dc309fdd63df6c71031c5f3019e97d1a226aab55d696159d4dec3c6077765",
+    "data/rf_source_features.npz": "4e372860cb7812e2ef6a0629cd13edc201cd60757b3a7823099d09839c45c3d2",
+    "data/source_window_origins.csv.gz": "20ba5c59fe237592970f7a547c566db17df6dee382437b5b469b723acaaa17de",
+    "reference/source_manifest.csv": "0a91d5d686d857f0d872e6049eb1d84d0adf1c218e4a9f6e12aedb774d8dcfd5",
+    "reference/source_audit.csv": "26450b2b523748b6f1189c30854e308e887392f3a60e8f183ca098b50ee8aba0",
+    "results/source_raw_audit.csv": "fdf6a1366b464c0236081d0c814969b0405f1513d248022b222581320a256486",
+    "data/runtime_example.csv.gz": "2ed8200c72f01a2e6ac52390ffc84bfbc3e1dadcb9f4343bc42fda004cf6ea4c",
+    "data/runtime_example_identity.json": "782e75fdf7eef0b9f015567c3ca80a745066799c3ff7cb8212c85441155f1719",
+    "data/rf_runtime_example.npz": "539321025f162c4a4738dd75edcc6cd46badb3f7f3f3ca658006bc3dc03562b2"
+  }
+}
